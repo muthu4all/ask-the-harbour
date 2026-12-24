@@ -4,6 +4,8 @@
 
 ![Three plans for getting a harbour ready for a storm, each with its winners and its losers](docs/plan.jpg)
 
+**[Open the harbour](https://muthu4all.github.io/ask-the-harbour/)** · [Read the book](https://muthu4all.github.io/ask-the-harbour/book/) · [The framework](https://muthu4all.github.io/ask-the-harbour/framework/) · [The proposal](https://muthu4all.github.io/ask-the-harbour/proposal/)
+
 A storm is coming in twenty-five hours. Somewhere out at sea is a white box of medicine. Three plans are on the screen. Each one is better for
 somebody and worse for somebody else, and says who.
 

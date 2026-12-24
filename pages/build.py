@@ -65,7 +65,7 @@ def page(name, path, chart, get, pdf):
     top = lambda css: f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title><meta name="author" content="Muthukumar"><meta name="description" content="{esc(sub)}"><link rel="icon" href="../icon.svg"><style>{css}</style></head><body>'
     d = f'../site/{name}'; os.makedirs(d, exist_ok=True)
     io.open(d + '/index.html', 'w', encoding='utf-8', newline='\n').write(top(B.F('../fonts/') + B.BASE + B.WEB + CSS) + bar + head + f'<div class="cols"><nav aria-label="On this page">{nav}</nav><main>{links}{h.replace("<p>[[checker]]</p>", CHECKER)}</main></div>{spy}</body></html>')
-    paper = h.replace('<p>[[checker]]</p>', '<p><em>The checker runs in the web edition of this page.</em></p>'); io.open(f'{name}.html', 'w', encoding='utf-8').write(top(B.F('../book/fonts/') + B.BASE + PRINT) + head + f'<main>{paper}</main></body></html>')
+    paper = re.sub(r'href="\.\./', 'href="https://muthu4all.github.io/ask-the-harbour/', h).replace('<p>[[checker]]</p>', '<p><em>The checker runs in the web edition of this page.</em></p>'); io.open(f'{name}.html', 'w', encoding='utf-8').write(top(B.F('../book/fonts/') + B.BASE + PRINT) + head + f'<main>{paper}</main></body></html>')
 
 page('framework', '../spec/framework.md', 4, [('answerable-twins.pdf', 'Read as a PDF'), ('answerable-twin.schema.json', 'Data format'), ('answerable.mjs', 'Checker code')], 'answerable-twins')
 page('proposal', '../proposal/proposal.md', 13, [('one-harbour-ten-questions.pdf', 'Read as a PDF'), ('../framework/', 'The framework'), ('../book/', 'The book')], 'one-harbour-ten-questions')
