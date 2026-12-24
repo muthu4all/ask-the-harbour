@@ -1,0 +1,313 @@
+{
+  "answerable": "1.0",
+  "twin": {
+    "id": "home-14",
+    "name": "Number 14",
+    "kind": "home",
+    "class": "home",
+    "level": 3,
+    "asOf": "2026-11-03T08:00:00Z",
+    "invented": true,
+    "goodFor": [
+      "new connections",
+      "repairs",
+      "permits"
+    ]
+  },
+  "governance": {
+    "approver": "Question office",
+    "independentBody": "Office of the Twin Commissioner",
+    "voluntary": true,
+    "paperRoute": {
+      "samePrice": true,
+      "days": 10
+    },
+    "correction": {
+      "days": 14,
+      "ifMissed": "their-version-stands"
+    },
+    "compensation": "Paid for harm from a wrong or unlawful answer, without proving intent.",
+    "questionsPerDay": 6,
+    "custodian": {
+      "name": "Harbour Town Custodians",
+      "canMove": true,
+      "looksAcrossCustomers": false
+    }
+  },
+  "things": [
+    {
+      "id": "house",
+      "type": "building",
+      "validFrom": "1998-05-01"
+    },
+    {
+      "id": "supply",
+      "type": "electricity connection",
+      "partOf": "house",
+      "connectedTo": [
+        "transformer-7"
+      ]
+    },
+    {
+      "id": "transformer-7",
+      "type": "street transformer",
+      "controlledBy": "Town Electric"
+    },
+    {
+      "id": "drain",
+      "type": "drain",
+      "partOf": "house",
+      "connectedTo": [
+        "sewer"
+      ]
+    },
+    {
+      "id": "sewer",
+      "type": "public sewer",
+      "controlledBy": "Town Water"
+    },
+    {
+      "id": "fence",
+      "type": "fence",
+      "partOf": "house"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-limit",
+      "thing": "supply",
+      "about": "thing",
+      "property": "supply limit",
+      "value": 9,
+      "unit": "kW",
+      "doubt": 0,
+      "observedAt": "2026-11-01T08:00:00Z",
+      "receivedAt": "2026-11-01T08:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Supply contract",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The owner",
+        "role": "owner"
+      }
+    },
+    {
+      "id": "f-peak",
+      "thing": "supply",
+      "about": "use",
+      "property": "highest load this month",
+      "value": 5.7,
+      "unit": "kW",
+      "doubt": 0.1,
+      "observedAt": "2026-11-02T08:00:00Z",
+      "receivedAt": "2026-11-02T08:00:00Z",
+      "goodUntil": "2026-12-02T08:00:00Z",
+      "how": "Sealed meter, checked by the supplier",
+      "grade": "A",
+      "answeredBy": {
+        "party": "The occupier",
+        "role": "occupier"
+      },
+      "deleteAfter": "2027-01-02T08:00:00Z"
+    },
+    {
+      "id": "f-fence",
+      "thing": "fence",
+      "about": "thing",
+      "property": "distance inside the plot edge",
+      "value": 0.12,
+      "unit": "m",
+      "doubt": 0.03,
+      "observedAt": "2024-06-11T09:00:00Z",
+      "receivedAt": "2024-06-11T09:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Land survey",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The owner",
+        "role": "owner"
+      }
+    },
+    {
+      "id": "f-floor-1",
+      "thing": "house",
+      "about": "thing",
+      "property": "floor area",
+      "value": 131,
+      "unit": "m2",
+      "doubt": 4,
+      "observedAt": "2019-03-02T10:00:00Z",
+      "receivedAt": "2019-03-02T10:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Old scan. It counted the shed as a bedroom.",
+      "grade": "D",
+      "answeredBy": {
+        "party": "The owner",
+        "role": "owner"
+      }
+    },
+    {
+      "id": "f-floor-2",
+      "thing": "house",
+      "about": "thing",
+      "property": "floor area",
+      "value": 118,
+      "unit": "m2",
+      "doubt": 1,
+      "observedAt": "2026-10-20T10:00:00Z",
+      "receivedAt": "2026-10-20T10:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Measured again after a correction",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The owner",
+        "role": "owner"
+      },
+      "supersedes": "f-fence"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-supply",
+      "version": 1,
+      "words": "The highest load of a home may not be above its supply limit.",
+      "authority": "Town Electric",
+      "effectiveFrom": "2020-01-01",
+      "check": {
+        "property": "highest load this month",
+        "is": "at-most",
+        "limit": 9,
+        "unit": "kW"
+      },
+      "tests": [
+        {
+          "value": 5.7,
+          "passes": true
+        },
+        {
+          "value": 9,
+          "passes": true
+        },
+        {
+          "value": 12.7,
+          "passes": false
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "S-01",
+      "version": 1,
+      "text": "Is this home’s highest load within its supply limit?",
+      "about": "use",
+      "step": 1,
+      "askers": [
+        "Town Electric"
+      ],
+      "purposes": [
+        "planning",
+        "contract"
+      ],
+      "legalBasis": "Supply contract, clause 4",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks",
+      "finest": "month",
+      "rule": "R-supply"
+    },
+    {
+      "id": "S-02",
+      "version": 1,
+      "text": "How much could this street move to after midnight?",
+      "about": "use",
+      "step": 1,
+      "askers": [
+        "Town Electric"
+      ],
+      "purposes": [
+        "planning"
+      ],
+      "legalBasis": "Network planning duty",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "nothing",
+      "finest": "hour",
+      "minGroup": 20
+    },
+    {
+      "id": "S-90",
+      "version": 1,
+      "text": "Was power used in this home at 2 a.m. on Tuesday?",
+      "about": "use",
+      "step": 1,
+      "askers": [],
+      "purposes": [],
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "never": {
+        "why": "The answer is finer than a billing month, so it would show how somebody lives.",
+        "instead": "Ask about the month, or about a street of twenty homes or more."
+      }
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-11-03T08:05:00Z",
+      "asker": {
+        "person": "R. Osei",
+        "office": "Town Electric"
+      },
+      "purpose": "contract",
+      "legalBasis": "Supply contract, clause 4",
+      "question": {
+        "id": "S-01",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "answered",
+      "answer": {
+        "says": "Yes",
+        "how": "Sealed meter, checked by the supplier",
+        "grade": "B",
+        "asOf": "2026-11-01T08:00:00Z",
+        "sure": "High",
+        "from": [
+          "f-limit",
+          "f-peak"
+        ]
+      },
+      "n": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": "00cad34ec3a4837a94a1449931df90835d183b87b9d7d41519e2111a9e44ce65"
+    },
+    {
+      "at": "2026-11-03T08:06:00Z",
+      "asker": {
+        "person": "R. Osei",
+        "office": "Town Electric"
+      },
+      "purpose": "planning",
+      "legalBasis": "None given",
+      "question": {
+        "id": "S-90",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "refused",
+      "refusal": {
+        "why": "The answer is finer than a billing month, so it would show how somebody lives.",
+        "instead": "Ask about the month, or about a street of twenty homes or more."
+      },
+      "n": 2,
+      "prev": "00cad34ec3a4837a94a1449931df90835d183b87b9d7d41519e2111a9e44ce65",
+      "receipt": "bc184f4a81513c252f79668707ed68e653777549df33f2c633a888d0cacb9236"
+    }
+  ]
+}

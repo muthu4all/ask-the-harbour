@@ -1,0 +1,432 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One harbour, ten questions, twelve months</title><meta name="author" content="Muthukumar"><meta name="description" content="A proposal to a government, and to the companies that would build it. By Muthukumar, December 2026."><link rel="icon" href="../icon.svg"><style>@font-face{font-family:"Source Serif 4";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/source-serif-4-latin-400-normal.woff2")format("woff2")}@font-face{font-family:"Source Serif 4";font-weight:400;font-style:italic;font-display:swap;src:url("../fonts/source-serif-4-latin-400-italic.woff2")format("woff2")}@font-face{font-family:"Source Serif 4";font-weight:600;font-style:normal;font-display:swap;src:url("../fonts/source-serif-4-latin-600-normal.woff2")format("woff2")}@font-face{font-family:"Source Serif 4";font-weight:600;font-style:italic;font-display:swap;src:url("../fonts/source-serif-4-latin-600-italic.woff2")format("woff2")}@font-face{font-family:"Barlow Condensed";font-weight:600;font-style:normal;font-display:swap;src:url("../fonts/barlow-condensed-latin-600-normal.woff2")format("woff2")}@font-face{font-family:"B612";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/b612-latin-400-normal.woff2")format("woff2")}@font-face{font-family:"B612";font-weight:600;font-style:normal;font-display:swap;src:url("../fonts/b612-latin-700-normal.woff2")format("woff2")}@font-face{font-family:"B612";font-weight:400;font-style:italic;font-display:swap;src:url("../fonts/b612-latin-400-italic.woff2")format("woff2")}@font-face{font-family:"B612 Mono";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/b612-mono-latin-400-normal.woff2")format("woff2")}*{box-sizing:border-box}:root{--ink:#14262E;--mut:#55646A;--paper:#FBF8F0;--buff:#EFE6CE;--mag:#A12A68;--blue:#2C6487;--green:#1F6A5C;--red:#B23F26;--line:#D8D0BC}
+body{margin:0;color:var(--ink);font-family:"Source Serif 4",Georgia,serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;hyphens:manual}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:600;line-height:1.08;text-wrap:balance}sup{line-height:0;font-size:.68em}sup a{color:var(--mag);text-decoration:none;font-family:B612}a{color:var(--blue)}
+figure{margin:1.5em 0}figure img,figure svg{display:block;width:100%;height:auto}figcaption{font-family:B612,sans-serif;font-size:.8em;line-height:1.45;color:var(--mut);margin-top:.55em}figcaption p{margin:0}
+aside{font-size:.97em}aside>b{display:block;font-family:"Barlow Condensed";font-size:1.12em;margin-bottom:.15em}aside p{margin:0}.seat{border-left:3px solid var(--mag);padding:.1em 0 .15em 1em;margin:1.3em 0;font-style:italic}.seat>b{font-style:normal;color:var(--mag)}
+.try{background:#DCE7E2;border-radius:6px;padding:.85em 1.1em 1em;margin:1.6em 0 0}.try>b{color:var(--green)}.try p,.try{font-family:B612,sans-serif;font-size:.88em;line-height:1.5}.try>b{font-size:1.3em}
+blockquote{margin:1.2em 0;padding:.75em 1.1em;background:var(--buff);border-radius:6px}blockquote p{margin:0}
+.tw{margin:1.4em 0;overflow-x:auto}table{border-collapse:collapse;width:100%;font-family:B612,sans-serif;font-size:.8em;line-height:1.4}th{text-align:left;font-family:"Barlow Condensed";font-size:1.22em;border-bottom:1.5px solid var(--ink);padding:.3em .7em .3em 0;vertical-align:bottom}td{border-bottom:1px solid var(--line);padding:.42em .7em .42em 0;vertical-align:top}.num th:not(:first-child),.num td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.sum td{font-weight:600;border-bottom:1.2px solid var(--ink)}
+.open{position:relative;color:var(--ink)}.open svg{display:block}.no{font-family:"Barlow Condensed";color:var(--mag);line-height:.8}html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}body{background:var(--paper);font-size:19px;line-height:1.62}p{margin:0 0 1.05em}h2{font-size:1.85em;margin:1.7em 0 .5em}h3{font-size:1.25em}main{max-width:720px;margin:0 auto;padding:0 22px 90px}li{margin:.4em 0}
+.bar{position:sticky;top:0;z-index:5;display:flex;gap:18px;align-items:center;background:var(--ink);color:#fff;padding:0 20px;height:52px;font:600 19px "Barlow Condensed"}.bar a{color:#fff;text-decoration:none;white-space:nowrap}.bar span{flex:1}.bar i{position:absolute;left:0;bottom:0;height:3px;width:0;background:#F2B632}
+.cover{position:relative;height:min(92vh,900px);color:#fff;overflow:hidden;background:#14262E}.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}.cover div{position:relative;max-width:1100px;margin:0 auto;padding:9vh 24px 0}.cover h1{font-size:clamp(58px,11vw,132px);line-height:.9;margin:0}.cover p{font:clamp(16px,2vw,22px)/1.45 B612;max-width:24em;margin:.9em 0}.cover .cb{font:600 24px "Barlow Condensed";padding-top:0}.tt{display:none}
+.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#0c1b22cc,#0c1b2266 45%,#0c1b2200 75%)}.cover div{z-index:1}@media(max-width:700px){.bar .wide{display:none}figure.svg{overflow-x:auto}figure.svg svg{min-width:600px}figure.svg figcaption{position:sticky;left:0;max-width:calc(100vw - 44px)}}.toc{padding-top:52px}.toc a{display:flex;gap:14px;color:var(--ink);text-decoration:none;padding:9px 0;border-bottom:1px solid var(--line)}.toc a:hover i{color:var(--mag)}.toc b{width:34px;color:var(--mag);font:600 23px/1.3 "Barlow Condensed"}.toc i{font-style:normal}.toc em{display:none}
+.ch{padding-top:88px}.open svg{height:300px;width:100%;border-radius:8px}.ot{display:grid;grid-template-columns:auto 1fr;gap:0 22px;padding:26px 0 18px}.no{font-size:92px;grid-row:span 2}.ot h1{font-size:clamp(38px,6.5vw,58px);margin:0}.ot p{margin:.5em 0 0;font:16px/1.5 B612;color:var(--mut)}
+figure{margin:2em 0}.pic img{border-radius:6px}@media(min-width:1000px){.pic{margin-left:-110px;margin-right:-110px}.pic figcaption{padding:0 110px}.t-shop,.t-house,.t-factory{margin-left:0;margin-right:0}.t-shop figcaption,.t-house figcaption,.t-factory figcaption{padding:0}}.sv{overflow-x:auto}.sv svg{min-width:560px}.bk{padding-top:56px}.src{font-size:15px;line-height:1.5}.src li{overflow-wrap:anywhere}a:focus-visible{outline:3px solid #F2B632;outline-offset:2px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.bar a[aria-current]{color:#F2B632}.bar{gap:22px;overflow-x:auto}.bar b{font-weight:600}.bar b:last-child{text-transform:none}
+.head{position:relative;background:var(--ink);color:#fff;overflow:hidden}.head svg{position:absolute;inset:0;width:100%;height:100%;opacity:.28}.head div{position:relative;max-width:1100px;margin:0 auto;padding:clamp(48px,9vw,104px) 22px clamp(36px,6vw,64px)}
+.head h1{font-size:clamp(44px,8vw,92px);line-height:.95;margin:0;max-width:12em}.head p{font:clamp(16px,2vw,21px)/1.5 B612;max-width:33em;margin:1em 0 0}
+.cols{max-width:1100px;margin:0 auto;padding:0 22px 90px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:64px}.cols main{max-width:none;padding:0;margin:0}
+.cols nav{position:sticky;top:52px;align-self:start;max-height:calc(100vh - 52px);overflow:auto;padding:44px 0;font:14px/1.4 B612}.cols nav a{display:block;color:var(--mut);text-decoration:none;padding:6px 0}.cols nav a:hover,.cols nav a.on{color:var(--mag)}
+main h2{scroll-margin-top:70px}table{font-size:.78em}td code,.id{font-family:"B612 Mono",monospace;font-size:.95em;white-space:nowrap}
+.chk{border:1px solid var(--line);border-radius:8px;background:#fff;padding:18px;margin:1.6em 0;font:15px/1.5 B612}.chk .row{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.chk label{display:block;flex:1 1 220px;font-size:13px;color:var(--mut)}.chk select{display:block;width:100%;margin-top:5px;font:15px B612;padding:9px;border:1px solid #8a9599;border-radius:5px;background:#fff;color:var(--ink)}
+.chk textarea{display:block;width:100%;box-sizing:border-box;height:360px;margin-top:14px;font:13px/1.5 "B612 Mono",monospace;padding:12px;border:1px solid #8a9599;border-radius:5px;background:#FBF8F0;color:var(--ink);resize:vertical;white-space:pre;overflow:auto}
+.chk output{display:block;margin-top:14px;min-height:5.2em}.chk output h4{font:600 24px/1.15 "Barlow Condensed";margin:0 0 6px}.chk .good{color:var(--green)}.chk .bad{color:#B23F26}.chk ul{list-style:none;margin:0;padding:0}.chk li{margin:0;padding:8px 0;border-top:1px solid var(--line)}.chk li b{font-family:"B612 Mono",monospace;font-weight:400;color:var(--mag);margin-right:.7em}
+.chk :focus-visible,.bar a:focus-visible,nav a:focus-visible{outline:3px solid #F2B632;outline-offset:2px}
+.get{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 1.6em;padding:34px 0 0}.get a{font:600 19px "Barlow Condensed";text-decoration:none;color:var(--ink);border:1.5px solid var(--ink);border-radius:6px;padding:7px 14px}.get a:hover{background:var(--ink);color:#fff}
+.src{border-top:1px solid var(--line);margin-top:56px;padding-top:18px}
+@media(max-width:860px){.cols{display:block}.cols nav{display:none}.tw table{min-width:560px}.tw table.fit{min-width:0}}@media(max-width:520px){.bar{gap:16px;padding:0 14px;font-size:17px}.bar .long{display:none}.bar b:last-child{display:inline-block}.bar b:last-child::first-letter{text-transform:uppercase}}
+</style></head><body><nav class="bar" aria-label="Site"><a href="../"><b class="long">Open the </b><b>harbour</b></a><span></span><a href="../book/">Book</a><a href="../framework/">Framework</a><a href="../proposal/" aria-current="page">Proposal</a></nav><header class="head"><svg viewBox="0 0 700 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M334 457L343 458L352 458L362 457L369 456L376 455L385 452L390 451L399 447L404 445L409 442L417 438L423 434L428 430L432 426L437 422L442 418L446 414L451 409L456 404L460 399L465 393L470 388L474 383L479 378L484 374L489 370L493 366L500 362L507 358L512 356L521 353L526 352L536 349L541 348L550 346L559 345L565 344L573 342L583 340L588 339L597 337L606 334L611 333L620 330L625 328L634 325L639 322L644 320L653 315L658 313L662 309L667 306L673 301L678 296L682 292L686 287L691 280L694 273L696 268L699 259L700 249L699 240L697 231L695 224L692 216L689 212L686 207L681 202L677 197L672 193L666 188L659 184L653 180L648 178L639 174L634 173L625 170L620 169L611 168L601 167L592 167L583 167L573 168L564 169L559 170L550 173L545 174L536 177L531 179L521 183L517 185L512 188L503 193L498 196L493 199L489 203L483 207L477 212L471 216L465 221L460 226L456 230L451 234L446 238L442 241L437 245L430 249L423 253L418 255L409 259L404 260L395 263L390 264L381 265L371 267L364 268L357 269L348 271L340 273L334 275L324 277L319 279L310 282L305 284L299 287L291 291L287 294L282 297L277 301L271 306L267 311L263 315L258 322L254 329L252 334L249 344L248 348L247 358L247 367L249 376L250 381L252 391L254 395L258 404L262 409L265 414L268 419L272 424L277 429L282 433L287 438L294 442L301 446L305 448L313 452L319 454L329 456L334 457Z" fill="#A9CBDD" fill-rule="evenodd"/><path d="M338 513L348 515L357 516L366 517L376 517L385 516L395 514L402 513L409 511L418 508L423 506L429 504L437 500L442 498L448 494L456 489L460 486L465 483L470 480L476 475L483 471L489 466L493 463L498 459L503 456L508 452L515 447L521 442L526 439L531 436L537 433L545 428L550 426L554 423L564 419L568 417L574 414L583 411L587 409L597 405L601 404L611 400L615 399L625 396L630 394L639 392L644 390L653 388L659 386L667 384L675 381L681 380L691 377L695 375L700 372L700 362L700 353L700 344L700 334L700 325L700 315L700 306L700 296L700 287L700 278L700 268L700 259L700 249L700 240L700 231L700 221L700 212L700 202L700 193L700 184L700 174L700 165L700 155L700 146L700 136L700 127L700 118L700 108L700 99L700 90L695 89L686 86L681 84L672 82L663 80L658 79L648 78L639 77L630 76L620 76L611 77L601 77L592 78L583 80L578 80L568 82L559 85L554 86L545 88L540 90L531 93L526 94L517 98L512 100L503 103L498 105L491 108L484 111L479 113L470 118L465 120L460 122L451 127L446 129L441 132L432 136L428 138L421 141L413 145L409 147L401 151L395 154L390 156L381 160L376 162L369 165L362 168L357 170L348 173L343 175L334 178L329 180L319 183L315 185L305 188L301 189L291 193L287 194L277 197L272 199L264 202L258 204L252 207L244 210L240 213L232 216L226 220L221 223L216 227L211 231L206 235L202 240L197 247L193 254L191 259L189 268L188 275L187 282L188 292L188 298L189 306L190 315L192 325L193 329L195 339L197 348L199 353L202 362L203 367L207 376L209 381L211 388L215 395L217 400L221 408L224 414L227 419L230 425L235 432L239 438L242 442L246 447L249 452L254 457L258 462L263 467L268 472L272 476L277 481L282 485L288 489L295 494L301 498L305 500L312 504L319 507L324 509L334 512L338 513ZM331 456L324 455L315 452L310 450L303 447L296 443L291 440L287 437L282 433L276 428L272 424L268 418L263 412L259 405L256 400L254 394L251 386L249 378L248 372L247 362L248 353L249 345L251 339L254 331L257 325L260 320L263 315L268 310L272 305L277 301L283 296L290 292L296 288L301 286L309 282L315 280L323 278L329 276L338 273L343 272L352 270L362 269L366 268L376 266L385 265L390 264L399 261L409 259L413 257L421 254L428 251L432 248L437 245L443 240L449 235L455 231L460 226L465 221L470 217L474 214L479 210L484 206L489 202L496 198L503 193L507 191L512 188L521 184L526 181L532 179L540 176L545 174L554 171L564 169L568 169L578 167L587 167L597 167L606 167L615 168L621 169L630 171L639 174L644 176L650 179L658 183L662 186L667 189L672 193L677 198L682 202L686 207L691 215L694 221L696 226L699 235L700 245L699 254L698 264L695 271L692 278L689 282L686 287L681 293L677 298L672 302L667 306L661 311L653 315L648 318L644 320L634 325L630 326L621 329L615 331L607 334L601 336L592 338L587 339L578 341L568 343L564 344L554 346L545 347L540 348L531 350L522 353L517 354L509 358L503 361L498 363L492 367L486 372L481 376L477 381L472 386L468 391L464 395L459 400L455 405L450 409L446 414L441 419L436 424L430 428L424 433L418 437L413 440L409 442L399 447L395 449L387 452L381 454L371 456L366 457L357 458L348 458L338 457L331 456Z" fill="#C3DBE6" fill-rule="evenodd"/><path d="M216 560L226 560L235 560L244 560L254 560L263 560L272 560L282 560L291 560L301 560L310 560L319 560L329 560L338 560L348 560L357 560L366 560L376 560L385 560L395 560L404 560L413 560L423 560L432 560L442 560L451 560L460 560L470 560L479 560L489 560L498 560L507 560L517 560L526 560L536 560L545 560L554 560L564 560L573 560L583 560L592 560L601 560L601 558L597 551L594 546L592 541L590 532L590 522L592 513L593 508L597 501L601 494L605 489L610 485L615 480L620 476L625 473L630 471L639 466L644 464L652 461L658 460L667 458L676 456L681 456L691 456L700 456L700 447L700 438L700 428L700 419L700 409L700 400L700 391L700 381L700 374L692 376L686 378L677 381L672 382L662 385L658 386L648 389L643 391L634 393L627 395L620 397L612 400L606 402L598 405L592 407L586 409L578 413L573 415L564 419L559 421L554 424L545 428L540 431L536 434L529 438L522 442L517 446L512 449L507 452L502 456L495 461L489 466L484 470L479 473L474 477L470 480L463 485L456 489L451 492L446 495L439 499L432 502L428 504L418 508L413 510L404 512L399 513L390 515L381 516L371 517L362 517L352 516L343 514L338 513L329 510L323 508L315 505L310 503L303 499L296 495L291 492L287 488L282 484L276 480L271 475L266 471L262 466L257 461L253 456L249 451L244 445L240 439L236 433L232 428L230 424L226 417L222 409L219 405L216 399L212 391L210 386L207 376L205 372L202 363L200 358L197 348L196 344L194 334L193 328L191 320L189 311L188 301L188 296L187 287L188 278L188 273L190 264L193 256L196 249L198 245L202 240L207 235L211 230L217 226L224 221L230 218L235 215L241 212L249 208L254 206L263 203L268 201L276 198L282 196L290 193L296 191L304 188L310 186L318 184L324 182L332 179L338 177L345 174L352 171L357 169L366 166L371 164L380 160L385 158L391 155L399 151L404 149L411 146L418 143L423 140L431 136L437 134L442 131L450 127L456 124L460 122L470 118L474 116L480 113L489 109L493 107L502 104L507 101L514 99L521 96L527 94L536 91L542 89L550 87L558 85L564 83L573 81L580 80L587 79L597 78L606 77L615 76L625 76L634 76L644 77L653 78L662 80L667 81L677 83L683 85L691 87L697 89L700 89L700 80L700 71L700 61L700 52L700 42L700 33L700 24L700 14L700 5L695 0L686 0L677 0L667 0L658 0L648 0L639 0L630 0L620 0L611 0L601 0L592 0L583 0L573 0L564 0L554 0L545 0L536 0L526 0L517 0L507 0L498 0L489 0L479 0L470 0L466 5L463 9L459 14L455 19L451 24L446 28L441 33L435 38L429 42L423 47L418 51L413 54L409 57L401 61L395 65L390 68L384 71L376 75L371 77L363 80L357 83L351 85L343 88L337 89L329 92L321 94L315 96L305 98L299 99L291 100L282 101L272 103L263 103L258 104L249 104L240 104L233 104L226 103L216 102L207 101L197 99L193 98L183 96L177 94L169 91L164 89L155 85L150 83L146 80L138 75L132 71L127 67L122 62L117 58L113 52L109 47L105 42L102 38L99 31L95 24L93 19L90 9L88 5L85 0L75 0L66 0L56 0L47 0L38 0L28 0L19 0L9 0L0 0L0 9L0 19L0 28L0 38L0 47L0 56L0 66L0 75L0 85L0 94L0 104L0 113L0 122L0 132L0 141L0 151L0 160L0 169L0 179L0 188L0 198L0 207L0 216L0 226L0 235L0 245L0 254L0 264L0 273L0 282L0 292L0 301L5 302L14 302L23 303L33 305L39 306L47 308L56 310L61 312L70 315L75 318L81 320L89 324L94 327L99 329L106 334L113 338L117 342L122 345L127 349L132 353L137 358L141 362L146 367L150 372L155 377L160 383L164 389L169 395L172 400L175 405L179 410L183 417L187 424L190 428L193 433L197 442L200 447L203 452L207 460L210 466L212 471L216 480L217 485L220 494L221 499L223 508L224 518L224 527L223 536L221 543L218 551L216 556L216 560Z" fill="#DBE8EA" fill-rule="evenodd"/><path d="M132 560L141 560L150 560L160 560L169 560L179 560L188 560L197 560L207 560L214 560L216 555L220 546L221 541L223 532L224 522L224 513L222 504L221 496L219 489L216 482L214 475L211 470L207 461L205 456L202 450L198 442L195 438L192 433L188 425L184 419L181 414L178 409L174 403L169 396L165 391L162 386L158 381L154 376L150 372L146 367L141 362L136 357L131 353L126 348L120 344L113 339L108 335L103 332L99 329L90 325L85 322L80 320L70 316L66 314L57 311L52 309L42 307L38 305L28 304L19 303L9 302L0 302L0 311L0 320L0 329L0 339L0 348L0 358L0 367L0 375L9 373L19 372L23 371L33 371L40 372L47 373L56 374L65 376L70 378L79 381L85 383L90 386L98 391L103 394L108 397L113 400L119 405L124 409L129 414L134 419L138 424L141 428L146 434L150 441L154 447L156 452L160 460L162 466L164 475L165 480L167 489L167 499L165 508L164 513L161 522L159 527L155 535L151 541L147 546L142 551L137 555L132 560L132 560Z" fill="#F3EFE4" fill-rule="evenodd"/><path d="M601 558L606 560L615 560L625 560L634 560L644 560L653 560L662 560L672 560L681 560L691 560L700 560L700 551L700 541L700 532L700 522L700 513L700 504L700 494L700 485L700 475L700 466L700 456L695 456L686 456L677 456L672 457L662 459L653 461L648 462L639 466L634 468L630 471L622 475L615 480L611 484L606 489L601 494L598 499L595 504L592 512L591 518L590 527L591 536L592 541L596 551L599 555Z" fill="#F3EFE4" fill-rule="evenodd"/><path d="M235 104L244 104L254 104L258 104L268 103L277 102L287 101L296 99L301 99L310 97L319 94L324 93L334 91L338 89L348 86L352 84L362 81L366 79L374 75L381 72L385 70L393 66L399 62L404 60L409 56L416 52L423 47L428 44L432 40L437 36L442 32L446 28L451 23L456 18L460 13L465 6L469 0L460 0L451 0L442 0L432 0L423 0L413 0L404 0L395 0L385 0L376 0L366 0L357 0L348 0L338 0L329 0L319 0L310 0L301 0L291 0L282 0L272 0L263 0L254 0L244 0L235 0L226 0L216 0L207 0L197 0L188 0L179 0L169 0L160 0L150 0L141 0L132 0L122 0L113 0L103 0L94 0L87 0L89 8L91 14L94 21L97 28L99 33L103 40L108 46L112 52L116 56L121 61L126 66L132 70L136 74L141 77L146 80L154 85L160 87L164 89L174 93L179 94L188 97L195 99L202 100L211 102L221 103L230 103L235 104Z" fill="#F3EFE4" fill-rule="evenodd"/><path d="M5 560L14 560L23 560L33 560L42 560L52 560L61 560L70 560L80 560L89 560L99 560L108 560L117 560L127 560L132 560L137 555L142 551L147 546L151 541L155 535L159 527L161 522L164 513L165 508L167 499L167 489L165 480L164 475L162 466L160 460L156 452L154 447L150 441L146 434L141 428L138 424L134 419L129 414L124 409L119 405L113 400L108 397L103 394L98 391L90 386L85 383L79 381L70 378L65 376L56 374L47 373L40 372L33 371L23 371L19 372L9 373L0 375L0 381L0 391L0 400L0 409L0 419L0 428L0 438L0 447L0 456L0 466L0 475L0 485L0 494L0 504L0 513L0 522L0 532L0 541L0 551L0 560Z" fill="#E6D9B8" fill-rule="evenodd"/><path d="M324 414L319 412L314 409L308 405L303 400L299 395L296 389L293 381L292 372L294 362L296 357L301 350L305 344L310 340L315 337L321 334L329 331L338 329L343 329L352 329L360 329L366 331L376 334L381 336L385 339L390 344L395 348L399 357L401 362L401 372L399 381L397 386L395 391L390 397L385 402L381 406L375 409L366 413L362 415L352 417L343 418L334 417L324 414" fill="none" stroke="#2C6487" stroke-width="1.5" opacity=".62"/><path d="M338 438L334 437L324 435L316 433L310 430L305 428L299 424L293 419L288 414L284 409L280 405L277 400L273 391L271 386L269 376L269 367L270 358L272 348L275 344L277 339L282 333L287 327L291 323L296 320L303 315L310 311L315 309L324 306L329 305L338 303L348 302L357 301L366 301L376 302L385 303L395 305L399 307L409 310L413 312L420 315L427 320L431 325L435 329L437 334L440 344L440 353L439 362L437 371L435 376L432 383L428 391L425 395L422 400L418 405L413 410L409 414L403 419L396 424L390 427L385 430L377 433L371 435L362 437L357 438L348 438L338 438" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M568 292L564 291L554 290L545 287L540 284L536 281L531 275L528 268L528 259L531 251L534 245L538 240L542 235L548 231L554 226L559 224L565 221L573 219L583 217L587 216L592 216L601 217L611 220L615 222L622 226L627 231L631 235L634 243L635 249L634 257L632 264L629 268L625 273L619 278L612 282L606 285L601 287L592 289L583 291L575 292L568 292" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M334 457L329 456L319 454L313 452L305 448L301 446L294 442L287 438L282 433L277 429L272 424L268 419L265 414L262 409L258 404L254 395L252 391L250 381L249 376L247 367L247 358L248 348L249 344L252 334L254 329L258 322L263 315L267 311L271 306L277 301L282 297L287 294L291 291L299 287L305 284L310 282L319 279L324 277L334 275L340 273L348 271L357 269L364 268L371 267L381 265L390 264L395 263L404 260L409 259L418 255L423 253L430 249L437 245L442 241L446 238L451 234L456 230L460 226L465 221L471 216L477 212L483 207L489 203L493 199L498 196L503 193L512 188L517 185L521 183L531 179L536 177L545 174L550 173L559 170L564 169L573 168L583 167L592 167L601 167L611 168L620 169L625 170L634 173L639 174L648 178L653 180L659 184L666 188L672 193L677 197L681 202L686 207L689 212L692 216L695 224L697 231L699 240L700 249L699 259L696 268L694 273L691 280L686 287L682 292L678 296L673 301L667 306L662 309L658 313L653 315L644 320L639 322L634 325L625 328L620 330L611 333L606 334L597 337L588 339L583 340L573 342L565 344L559 345L550 346L541 348L536 349L526 352L521 353L512 356L507 358L500 362L493 366L489 370L484 374L479 378L474 383L470 388L465 393L460 399L456 404L451 409L446 414L442 418L437 422L432 426L428 430L423 434L417 438L409 442L404 445L399 447L390 451L385 452L376 455L369 456L362 457L352 458L343 458L334 457" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M700 332L695 335L688 339L681 342L677 345L668 348L662 351L656 353L648 356L643 358L634 361L629 362L620 365L613 367L606 369L597 372L592 373L583 376L578 378L568 380L564 382L554 385L550 387L540 390L536 392L528 395L521 399L517 401L510 405L503 409L498 413L493 416L489 419L483 424L477 428L471 433L465 437L460 441L456 444L451 447L444 452L437 456L432 459L428 462L419 466L413 469L409 471L399 474L395 475L385 478L376 479L371 480L362 481L352 481L343 480L338 480L329 478L319 476L315 474L306 471L301 468L296 466L289 461L282 457L277 453L272 449L268 444L263 440L258 434L254 428L250 424L247 419L244 414L240 406L237 400L235 395L231 386L230 381L227 372L226 363L225 358L224 348L224 339L225 329L226 325L228 315L230 310L234 301L237 296L240 292L244 285L249 280L254 275L258 271L263 267L268 263L275 259L282 255L287 252L292 249L301 245L305 243L313 240L319 238L325 235L334 232L338 230L348 227L352 225L362 221L366 219L373 216L381 213L385 211L392 207L399 203L404 201L409 198L417 193L423 190L428 187L433 184L441 179L446 176L451 173L457 169L465 165L470 163L475 160L484 155L489 153L494 151L503 147L507 145L517 141L521 140L531 137L536 135L545 133L550 132L559 130L568 128L578 127L583 127L592 126L601 126L611 126L618 127L625 128L634 129L644 131L648 133L658 135L662 137L672 141L677 143L683 146L691 150L695 153L700 156" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M700 374L692 376L686 378L677 381L672 382L662 385L658 386L648 389L643 391L634 393L627 395L620 397L612 400L606 402L598 405L592 407L586 409L578 413L573 415L564 419L559 421L554 424L545 428L540 431L536 434L529 438L522 442L517 446L512 449L507 452L502 456L495 461L489 466L484 470L479 473L474 477L470 480L463 485L456 489L451 492L446 495L439 499L432 502L428 504L418 508L413 510L404 512L399 513L390 515L381 516L371 517L362 517L352 516L343 514L338 513L329 510L323 508L315 505L310 503L303 499L296 495L291 492L287 488L282 484L276 480L271 475L266 471L262 466L257 461L253 456L249 451L244 445L240 439L236 433L232 428L230 424L226 417L222 409L219 405L216 399L212 391L210 386L207 376L205 372L202 363L200 358L197 348L196 344L194 334L193 328L191 320L189 311L188 301L188 296L187 287L188 278L188 273L190 264L193 256L196 249L198 245L202 240L207 235L211 230L217 226L224 221L230 218L235 215L241 212L249 208L254 206L263 203L268 201L276 198L282 196L290 193L296 191L304 188L310 186L318 184L324 182L332 179L338 177L345 174L352 171L357 169L366 166L371 164L380 160L385 158L391 155L399 151L404 149L411 146L418 143L423 140L431 136L437 134L442 131L450 127L456 124L460 122L470 118L474 116L480 113L489 109L493 107L502 104L507 101L514 99L521 96L527 94L536 91L542 89L550 87L558 85L564 83L573 81L580 80L587 79L597 78L606 77L615 76L625 76L634 76L644 77L653 78L662 80L667 81L677 83L683 85L691 87L697 89" fill="none" stroke="#2C6487" stroke-width="1.5" opacity=".62"/><path d="M276 560L275 551L273 541L272 536L269 527L267 522L263 514L260 508L257 504L254 497L249 489L246 485L243 480L240 474L235 467L231 461L228 456L226 452L221 444L217 438L214 433L211 428L207 420L203 414L201 409L197 403L193 395L190 391L188 386L183 378L180 372L177 367L174 361L169 353L166 348L163 344L160 339L155 332L150 326L146 320L141 315L137 311L133 306L129 301L124 296L119 292L115 287L109 282L104 278L99 273L94 269L89 265L85 261L80 258L75 254L68 249L61 245L56 242L52 240L42 236L38 234L28 231L23 229L14 227L5 226L0 225" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M700 412L691 414L686 414L677 416L667 418L662 419L653 421L644 424L639 425L630 428L625 430L616 433L611 435L605 438L597 442L592 444L587 447L579 452L573 456L568 459L564 462L559 466L554 471L549 475L544 480L540 485L536 490L531 496L526 503L523 508L520 513L517 519L513 527L512 532L509 541L508 551L507 560" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M0 85L5 92L9 98L13 104L18 108L22 113L27 118L32 122L37 127L42 131L47 134L52 137L59 141L66 144L70 146L80 150L85 151L94 153L103 155L108 156L117 157L127 157L136 158L146 158L155 158L164 158L174 158L183 157L193 156L202 156L207 155L216 154L226 153L235 152L244 151L249 150L258 149L268 147L275 146L282 145L291 143L298 141L305 140L315 137L319 136L329 133L334 132L343 129L349 127L357 124L363 122L371 119L376 117L385 113L390 111L397 108L404 105L409 103L417 99L423 96L428 94L436 89L442 86L446 84L453 80L460 76L465 73L470 71L478 66L484 62L489 60L494 56L501 52L507 48L512 45L517 42L523 38L529 33L536 28L540 25L545 21L550 17L554 13L559 9L564 4" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M214 560L216 555L220 546L221 541L223 532L224 522L224 513L222 504L221 496L219 489L216 482L214 475L211 470L207 461L205 456L202 450L198 442L195 438L192 433L188 425L184 419L181 414L178 409L174 403L169 396L165 391L162 386L158 381L154 376L150 372L146 367L141 362L136 357L131 353L126 348L120 344L113 339L108 335L103 332L99 329L90 325L85 322L80 320L70 316L66 314L57 311L52 309L42 307L38 305L28 304L19 303L9 302L0 302" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M700 456L691 456L681 456L676 456L667 458L658 460L652 461L644 464L639 466L630 471L625 473L620 476L615 480L610 485L605 489L601 494L597 501L593 508L592 513L590 522L590 532L592 541L594 546L597 551L601 558" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M87 0L89 8L91 14L94 21L97 28L99 33L103 40L108 46L112 52L116 56L121 61L126 66L132 70L136 74L141 77L146 80L154 85L160 87L164 89L174 93L179 94L188 97L195 99L202 100L211 102L221 103L230 103L235 104L244 104L254 104L258 104L268 103L277 102L287 101L296 99L301 99L310 97L319 94L324 93L334 91L338 89L348 86L352 84L362 81L366 79L374 75L381 72L385 70L393 66L399 62L404 60L409 56L416 52L423 47L428 44L432 40L437 36L442 32L446 28L451 23L456 18L460 13L465 6L469 0" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M172 560L175 555L179 551L183 543L186 536L188 532L191 522L193 514L193 508L193 499L193 494L191 485L189 475L187 471L184 461L182 456L179 449L175 442L172 438L169 432L164 425L160 419L157 414L153 409L149 405L145 400L141 395L136 391L131 386L126 381L120 376L113 372L108 369L103 366L98 362L89 358L85 356L77 353L70 350L64 348L56 346L47 344L42 343L33 342L23 341L14 341L5 342" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M166 0L169 7L173 14L177 19L180 24L185 28L190 33L197 38L202 41L207 44L214 47L221 50L227 52L235 54L244 56L250 56L258 57L268 58L277 57L287 57L291 56L301 55L310 53L315 52L324 49L329 47L338 44L343 42L351 38L357 34L362 31L367 28L373 24L379 19L384 14L388 9L392 5L396 0" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M131 560L136 556L141 552L146 547L150 541L154 536L157 532L160 526L163 518L164 513L166 504L167 494L166 485L164 475L163 471L160 461L158 456L155 450L151 442L148 438L145 433L141 428L136 422L132 417L127 412L122 408L117 404L113 400L106 395L99 391L94 388L89 386L80 381L75 380L66 377L61 375L52 373L42 372L38 372L28 371L19 372L14 372L5 374" fill="none" stroke="#2C6487" stroke-width="1.5" opacity=".62"/><path d="M69 560L75 559L85 556L89 555L99 551L103 548L108 545L114 541L119 536L124 532L128 527L132 521L136 513L138 508L140 499L141 489L140 480L138 471L136 465L133 456L130 452L127 446L122 440L117 434L113 430L108 425L103 421L99 418L93 414L85 410L80 407L73 405L66 402L56 400L52 399L42 398L33 398L23 399L18 400L9 402L3 405" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M0 549L5 551L14 555L19 557L28 559L34 560" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><path d="M0 515L5 519L9 523L16 527L23 530L28 532L38 534L47 536L56 535L66 534L75 532L80 530L85 527L92 522L98 518L102 513L105 508L108 502L110 494L111 485L110 475L108 469L104 461L101 456L98 452L93 447L88 442L81 438L75 434L70 432L61 429L56 428L47 426L38 426L28 428L23 429L14 433L9 435L5 439L0 443" fill="none" stroke="#2C6487" stroke-width="0.7" opacity=".62"/><text x="221" y="462" font-family="B612" font-size="11" fill="#14262E" opacity=".75">6<tspan font-size="7.5" dy="3">3</tspan></text><text x="641" y="136" font-family="B612" font-size="11" fill="#14262E" opacity=".75">13<tspan font-size="7.5" dy="3">3</tspan></text><text x="182" y="170" font-family="B612" font-size="11" fill="#14262E" opacity=".75">8<tspan font-size="7.5" dy="3">3</tspan></text><text x="197" y="89" font-family="B612" font-size="11" fill="#14262E" opacity=".75">4<tspan font-size="7.5" dy="3">7</tspan></text><text x="174" y="425" font-family="B612" font-size="11" fill="#14262E" opacity=".75">2<tspan font-size="7.5" dy="3">8</tspan></text><text x="39" y="282" font-family="B612" font-size="11" fill="#14262E" opacity=".75">6<tspan font-size="7.5" dy="3">3</tspan></text><text x="499" y="359" font-family="B612" font-size="11" fill="#14262E" opacity=".75">15<tspan font-size="7.5" dy="3">6</tspan></text><text x="187" y="114" font-family="B612" font-size="11" fill="#14262E" opacity=".75">6<tspan font-size="7.5" dy="3">1</tspan></text><text x="566" y="514" font-family="B612" font-size="11" fill="#14262E" opacity=".75">6<tspan font-size="7.5" dy="3">1</tspan></text><text x="584" y="177" font-family="B612" font-size="11" fill="#14262E" opacity=".75">16<tspan font-size="7.5" dy="3">3</tspan></text><text x="60" y="335" font-family="B612" font-size="11" fill="#14262E" opacity=".75">3<tspan font-size="7.5" dy="3">2</tspan></text><text x="373" y="457" font-family="B612" font-size="11" fill="#14262E" opacity=".75">14<tspan font-size="7.5" dy="3">9</tspan></text><text x="641" y="524" font-family="B612" font-size="11" fill="#14262E" opacity=".75">3<tspan font-size="7.5" dy="3">8</tspan></text><text x="503" y="473" font-family="B612" font-size="11" fill="#14262E" opacity=".75">9<tspan font-size="7.5" dy="3">4</tspan></text><text x="258" y="518" font-family="B612" font-size="11" fill="#14262E" opacity=".75">7<tspan font-size="7.5" dy="3">0</tspan></text><text x="438" y="162" font-family="B612" font-size="11" fill="#14262E" opacity=".75">12<tspan font-size="7.5" dy="3">1</tspan></text><text x="476" y="106" font-family="B612" font-size="11" fill="#14262E" opacity=".75">9<tspan font-size="7.5" dy="3">9</tspan></text><text x="641" y="110" font-family="B612" font-size="11" fill="#14262E" opacity=".75">12<tspan font-size="7.5" dy="3">0</tspan></text><text x="487" y="256" font-family="B612" font-size="11" fill="#14262E" opacity=".75">17<tspan font-size="7.5" dy="3">1</tspan></text><text x="439" y="74" font-family="B612" font-size="11" fill="#14262E" opacity=".75">7<tspan font-size="7.5" dy="3">0</tspan></text><text x="596" y="209" font-family="B612" font-size="11" fill="#14262E" opacity=".75">18<tspan font-size="7.5" dy="3">0</tspan></text><text x="60" y="184" font-family="B612" font-size="11" fill="#14262E" opacity=".75">8<tspan font-size="7.5" dy="3">1</tspan></text><text x="335" y="170" font-family="B612" font-size="11" fill="#14262E" opacity=".75">10<tspan font-size="7.5" dy="3">1</tspan></text><text x="160" y="175" font-family="B612" font-size="11" fill="#14262E" opacity=".75">8<tspan font-size="7.5" dy="3">3</tspan></text><text x="613" y="187" font-family="B612" font-size="11" fill="#14262E" opacity=".75">16<tspan font-size="7.5" dy="3">8</tspan></text><text x="147" y="259" font-family="B612" font-size="11" fill="#14262E" opacity=".75">9<tspan font-size="7.5" dy="3">1</tspan></text><text x="597" y="240" font-family="B612" font-size="11" fill="#14262E" opacity=".75">18<tspan font-size="7.5" dy="3">7</tspan></text><text x="237" y="250" font-family="B612" font-size="11" fill="#14262E" opacity=".75">11<tspan font-size="7.5" dy="3">5</tspan></text><text x="137" y="191" font-family="B612" font-size="11" fill="#14262E" opacity=".75">8<tspan font-size="7.5" dy="3">5</tspan></text><text x="593" y="290" font-family="B612" font-size="11" fill="#14262E" opacity=".75">18<tspan font-size="7.5" dy="3">1</tspan></text><text x="257" y="47" font-family="B612" font-size="11" fill="#14262E" opacity=".75">2<tspan font-size="7.5" dy="3">1</tspan></text><text x="495" y="383" font-family="B612" font-size="11" fill="#14262E" opacity=".75">14<tspan font-size="7.5" dy="3">6</tspan></text><text x="196" y="231" font-family="B612" font-size="11" fill="#14262E" opacity=".75">10<tspan font-size="7.5" dy="3">1</tspan></text><text x="193" y="241" font-family="B612" font-size="11" fill="#14262E" opacity=".75">10<tspan font-size="7.5" dy="3">2</tspan></text><text x="375" y="347" font-family="B612" font-size="11" fill="#14262E" opacity=".75">21<tspan font-size="7.5" dy="3">9</tspan></text><text x="194" y="68" font-family="B612" font-size="11" fill="#14262E" opacity=".75">3<tspan font-size="7.5" dy="3">9</tspan></text><text x="247" y="438" font-family="B612" font-size="11" fill="#14262E" opacity=".75">10<tspan font-size="7.5" dy="3">6</tspan></text><text x="674" y="257" font-family="B612" font-size="11" fill="#14262E" opacity=".75">16<tspan font-size="7.5" dy="3">8</tspan></text><g stroke="#A12A68" fill="none" transform="translate(537 198)"><circle r="92" stroke-width="1.4"/><circle r="64" stroke-width=".8"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(0)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(10)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(20)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(30)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(40)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(50)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(60)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(70)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(80)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(90)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(100)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(110)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(120)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(130)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(140)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(150)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(160)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(170)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(180)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(190)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(200)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(210)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(220)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(230)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(240)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(250)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(260)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(270)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(280)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(290)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(300)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(310)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(320)"/><path d="M0 -92V-72" stroke-width="1.6" transform="rotate(330)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(340)"/><path d="M0 -92V-82" stroke-width="0.8" transform="rotate(350)"/><path d="M0 -112L7 -62H-7Z" fill="#A12A68" stroke="none"/></g><path d="M60 475L102 450L144 429L186 414L228 405L270 402L312 404L354 411L396 420L438 431L480 440L522 446L564 447" fill="none" stroke="#A12A68" stroke-width="2.6"/><path d="M564 447L606 443L648 432" fill="none" stroke="#A12A68" stroke-width="1.4" stroke-dasharray="3 7"/><circle cx="564" cy="447" r="8" fill="#A12A68" stroke="#fff" stroke-width="2.5"/></svg><div><h1>One harbour, ten questions, twelve months</h1><p>A proposal to a government, and to the companies that would build it. By Muthukumar, December 2026.</p></div></header><div class="cols"><nav aria-label="On this page"><a href="#request">The request</a><a href="#problem">The problem</a><a href="#get">What you would get</a><a href="#notget">What you would not get</a><a href="#example">Rehearsal, in one example</a><a href="#year">The first year</a><a href="#law">The law has to come first</a><a href="#offices">Three offices that are not friends</a><a href="#money">The money</a><a href="#stop">When to stop</a><a href="#risks">What could go wrong</a><a href="#enterprise">For the company that builds it</a><a href="#built">What has been built, and what has not</a><a href="#next">The next step</a></nav><main><p class="get"><a href="one-harbour-ten-questions.pdf">Read as a PDF</a><a href="../framework/">The framework</a><a href="../book/">The book</a></p><h2 id="request">The request</h2>
+<p>Choose one harbour. Let it answer ten questions that offices already have the legal right to ask. Measure before, measure after, and publish both. Decide in advance when to stop.</p>
+<p>That is the whole request. It is not a national platform, and this paper advises against buying one.</p>
+<h2 id="problem">The problem</h2>
+<p>A government knows a great deal and finds it hard to use. The planner&rsquo;s drawing, the tax roll, the electricity contract and the drain map describe four different houses. In a harbour, each company knows one part of a box&rsquo;s story, and the lorry driver waits for all of them.</p>
+<p>There are two usual answers. One is to do nothing. The other is to copy everything into one large database, which is expensive, soon out of date, and tempting to everybody who should not have it.</p>
+<p>There is a third. <strong>Let things keep their own records, and let them answer questions.</strong> Each question is on a public list. Each asker is named. Each answer says how it is known and how old it is. The person asked about can see who asked. We call it <em>Answerable Twins</em>, and the <a href="../framework/">full framework</a> is open.</p>
+<h2 id="get">What you would get</h2>
+<ul>
+<li><strong>One agreed answer</strong> in place of four documents that disagree.</li>
+<li><strong>Fewer pointless inspections</strong>, because the ones you make are aimed at a real gap.</li>
+<li><strong>Rehearsal.</strong> Try a rule on the twin before you try it on people, and see who pays for it.</li>
+<li><strong>Evidence that stands up.</strong> Every answer can be traced to its facts, its rule and its asker.</li>
+<li><strong>A map of disagreement.</strong> The first list of records that contradict each other may be worth the first year by itself.</li>
+</ul>
+<h2 id="notget">What you would not get</h2>
+<ul>
+<li>A map of everybody. If somebody offers you one, refuse it.</li>
+<li>A machine that catches determined liars. You still need inspectors.</li>
+<li>A saving that anyone can promise today. When we looked for an independent before-and-after study of a port twin, we did not find one. Almost every number came from a port or from its supplier.</li>
+</ul>
+<h2 id="example">Rehearsal, in one example</h2>
+<p>A council wants to ban lorries from the town road at night. In our simulator, an invented harbour, the ban does what it says: over two days, night lorries fall from 494 to 32. It also moves the queue to the morning. The slowest tenth of lorry visits go from 45 minutes to 85.</p>
+<p>It may still be the right rule. The point is that the council can argue about the real trade before the vote and not after it. <em>These numbers come from an invented place. They show the method and nothing about any real port.</em></p>
+<h2 id="year">The first year</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Months</th>
+<th>What happens</th>
+<th>You may go on only if</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1 to 3, measure</strong></td>
+<td>Record how things are now. Write the ten questions. Read them aloud to the people they are about</td>
+<td>The baseline is published</td>
+</tr>
+<tr>
+<td><strong>4 to 6, connect</strong></td>
+<td>Read from the systems that already exist. Replace nothing. List every disagreement between records</td>
+<td>One balance closes within its doubt</td>
+</tr>
+<tr>
+<td><strong>7 to 9, ask</strong></td>
+<td>Open the asking door. The government&rsquo;s own buildings and permits answer first</td>
+<td>Every answer has a receipt, and people can read who asked</td>
+</tr>
+<tr>
+<td><strong>10 to 12, publish</strong></td>
+<td>Results, errors, who asked, how many were refused. Switch one question off in public</td>
+<td>The independent body agrees that the result was real</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ten questions to begin with</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+<th>Who may ask</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Where is my permit, and who has it now?</td>
+<td>Anybody, about their own</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Did this box stay cold?</td>
+<td>Port health, the cargo owner</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Does the yard balance?</td>
+<td>Customs, the public</td>
+</tr>
+<tr>
+<td>4</td>
+<td>How many boxes weigh much more than their papers say?</td>
+<td>Customs</td>
+</tr>
+<tr>
+<td>5</td>
+<td>What dangerous goods are in this block, and what is beside them?</td>
+<td>The fire service, at once</td>
+</tr>
+<tr>
+<td>6</td>
+<td>How many lorries will leave for the town tonight?</td>
+<td>The city, the public</td>
+</tr>
+<tr>
+<td>7</td>
+<td>How long do boxes wait before they are collected?</td>
+<td>Anybody</td>
+</tr>
+<tr>
+<td>8</td>
+<td>What did ships put into the air at the quay today?</td>
+<td>Anybody</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Does the waste sent match the waste received?</td>
+<td>The environment office</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Give me the full papers for this one box</td>
+<td>Customs, with another office&rsquo;s signature</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first is about the government itself. That is on purpose.</p>
+<h3>How success is measured</h3>
+<p>Choose <strong>one</strong> result and name it now. We suggest the time that the slowest tenth of lorries spend at the gate, because drivers feel it, it is hard to flatter, and it can be measured with a clock. Record it for at least three months before anything changes. Let somebody who sold you nothing do the counting. Publish the bad weeks as well.</p>
+<h2 id="law">The law has to come first</h2>
+<p>These sentences need to exist, in your own legal language, before the first question is asked.</p>
+<ol>
+<li>An answer is a reason to look. It is not proof of guilt, and no penalty may follow from it alone.</li>
+<li>Every question has a lawful purpose, a named asker and an end date, and appears on a public list.</li>
+<li>Twins may not be joined together to describe a person.</li>
+<li>Anybody may see what is held about their things, correct it free of charge, and appeal to a human being.</li>
+<li>An official who misuses the door commits an offence.</li>
+<li>Refusing costs a home, a worker or a small firm nothing. The paper route has the same price and a published speed.</li>
+<li>Notice may be delayed for one named place, with outside approval and an end date. The number of delays is published each year.</li>
+<li>Anything compulsory ends after a fixed time unless it is renewed in public.</li>
+</ol>
+<p>Existing privacy laws may allow more than this. India&rsquo;s, for example, lets the central government exempt one of its own bodies by a notification.<sup><a href="#s1">1</a></sup> Promise the stricter standard anyway. A court may ask for it later, and trust is cheaper to buy at the beginning.<sup><a href="#s2">2</a></sup></p>
+<p><em>This is a list of intentions and not legal drafting. It needs lawyers from your own country.</em></p>
+<h2 id="offices">Three offices that are not friends</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Office</th>
+<th>Does</th>
+<th>Must never</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The standard</strong></td>
+<td>Looks after the format and the tests. A handful of people</td>
+<td>Run a twin</td>
+</tr>
+<tr>
+<td><strong>The independent body</strong></td>
+<td>Approves questions, inspects askers, can switch off a question the same day. Its own budget</td>
+<td>Ask questions</td>
+</tr>
+<tr>
+<td><strong>The departments</strong></td>
+<td>Ask</td>
+<td>Approve their own questions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="money">The money</h2>
+<p><strong>We do not give a figure.</strong> Anybody who gives you one before the first three months are over is guessing, and so would we be. What we can give is the shape of a sensible contract:</p>
+<ul>
+<li>pay for the result you named, and not for a platform;</li>
+<li>release money in four parts, one for each row of the table above;</li>
+<li>keep two suppliers who can replace each other, and test it once;</li>
+<li>own the data, the register and the right to leave, in an open format;</li>
+<li>never sign what you cannot end without stopping the service;</li>
+<li>let large firms pay their own way, and give the smallest a free and simple twin.</li>
+</ul>
+<p>Ask every bidder to fill in this table. The empty boxes will tell you more than the full ones.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cost</th>
+<th>First year</th>
+<th>Every year after</th>
+<th>Who pays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reading from existing systems</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Weighbridges, meters and seals</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>The gateway, the register and the log</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>The independent body</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Training, and time taken from daily work</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Helping small firms to join</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Leaving: moving everything to another supplier</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="stop">When to stop</h2>
+<p>Print this on the first page of the contract.</p>
+<ul>
+<li>The named result has not improved after two rounds of money.</li>
+<li>One supplier has become impossible to replace.</li>
+<li>Somebody misused the door, and nothing happened to them.</li>
+<li>The wrong flags fall mostly on the poor, or on one community.</li>
+<li>People who can leave are leaving.</li>
+</ul>
+<p>If one of these comes true, make it smaller or stop.</p>
+<h2 id="risks">What could go wrong</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>What we do about it</th>
+<th>What is left</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A twin that lies with a straight face</td>
+<td>Two scales, two owners, outside records, surprise visits</td>
+<td>If everybody involved lies together, only a visit finds it</td>
+</tr>
+<tr>
+<td>Officials who pry</td>
+<td>Named in the log, counted, outside approval</td>
+<td>Someone can still lie about their reason. Punish it</td>
+</tr>
+<tr>
+<td>&ldquo;Voluntary&rdquo; that is not</td>
+<td>The same price and speed on paper</td>
+<td>Watch the real waiting times</td>
+</tr>
+<tr>
+<td>A purpose that grows</td>
+<td>A new purpose needs a new law</td>
+<td>A bad law can still be passed</td>
+</tr>
+<tr>
+<td>One custodian holding everything</td>
+<td>Licences, no searching across customers, a rehearsed failure</td>
+<td>Nobody knows the right number</td>
+</tr>
+<tr>
+<td>A beautiful screen that nobody doubts</td>
+<td>Age and grade on every answer, published errors</td>
+<td>People like beautiful screens</td>
+</tr>
+<tr>
+<td>Rules with a mistake, everywhere at once</td>
+<td>Shadow running first, and recall of wrong answers</td>
+<td>Some harm before it is found</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="enterprise">For the company that builds it</h2>
+<p>A harbour, a factory group or a water company does not have to wait for a government. The same steps work inside one company.</p>
+<h3>The first ninety days</h3>
+<p><strong>Days 1 to 30.</strong> Choose one question that hurts. Name the person who will use the answer. Copy the data once, by hand if necessary, and find out whether the question can be answered at all.</p>
+<p><strong>Days 31 to 60.</strong> Connect the live sources for that one question. Make the balance close before anybody draws a picture. The gap is the most valuable thing you have made so far.</p>
+<p><strong>Days 61 to 90.</strong> Rehearse one real decision, make it, and compare. Publish how wrong the twin was, inside the company at least.</p>
+<h3>Who has to be in the room</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Person</th>
+<th>Owns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The duty planner</td>
+<td>The question, and whether the answer is any use</td>
+</tr>
+<tr>
+<td>The systems engineer</td>
+<td>Adapters that read and never write</td>
+</tr>
+<tr>
+<td>The safety officer</td>
+<td>The safety sheet and the stop button</td>
+</tr>
+<tr>
+<td>A workers&rsquo; representative</td>
+<td>What must never be asked</td>
+</tr>
+<tr>
+<td>The lawyer</td>
+<td>The register, the purposes and the end dates</td>
+</tr>
+<tr>
+<td>The finance director</td>
+<td>The result that was named, and the decision to stop</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Eight promises to put in the contract</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>The promise</th>
+<th>How to test it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The site works when the twin does not</td>
+<td>Switch the twin off for a day</td>
+</tr>
+<tr>
+<td>Any answer can be explained later</td>
+<td>Pick ten old answers. Find the facts, the rule and the asker</td>
+</tr>
+<tr>
+<td>An answer in two seconds, a plan in a minute</td>
+<td>Time it in the busiest hour</td>
+</tr>
+<tr>
+<td>Same facts, same question, same answer</td>
+<td>Ask twice</td>
+</tr>
+<tr>
+<td>Old facts look old</td>
+<td>Unplug a sensor and watch the screen</td>
+</tr>
+<tr>
+<td>Nobody can change the log quietly</td>
+<td>Pay your own people to try</td>
+</tr>
+<tr>
+<td>You can leave</td>
+<td>Export everything, and load it somewhere else</td>
+</tr>
+<tr>
+<td>The twin says how wrong it was</td>
+<td>Compare each forecast with the day, every month</td>
+</tr>
+</tbody>
+</table></div>
+<p>The numbers are places to start from. Do not begin with the picture. In a 2026 survey of 555 German manufacturers, 57 per cent said that they lacked the data needed for a digital twin.<sup><a href="#s3">3</a></sup> A three-dimensional model of missing data is a cartoon.</p>
+<h2 id="built">What has been built, and what has not</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Built, and you can check it</th>
+<th>Not built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A <a href="../">simulator</a> of an invented harbour: ships, cranes, yard, lorries and a planner that tests its plans on futures it has not seen</td>
+<td>A twin of any real place</td>
+</tr>
+<tr>
+<td>A question door that refuses, counts and logs, with rules that run</td>
+<td>Protection. In a web page all the data is on the visitor&rsquo;s computer, so it shows the <em>rule</em> and not the <em>security</em></td>
+</tr>
+<tr>
+<td>A data format, a checker, and a broken example for every rule</td>
+<td>Mappings to the standards that ports and factories use today</td>
+</tr>
+<tr>
+<td>A debate among six simulated viewpoints, printed in full</td>
+<td>A debate with the people who would live with it</td>
+</tr>
+<tr>
+<td>A <a href="../book/">book</a> that explains all of it in plain English</td>
+<td>A cost</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last line of the right-hand column, and the one above it, are the first job of a real project.</p>
+<h2 id="next">The next step</h2>
+<p>One meeting, with the harbour master, one customs officer, one haulier, one person who lives on the lorry road, and whoever has to sign. Two hours. Bring the ten questions and a red pen.</p>
+<p>If the five of them cannot agree on ten questions, you will have found that out for the price of the coffee.</p>
+<p><em>Contact: Muthukumar Subramanian, <a href="https://www.linkedin.com/in/muthu4all">linkedin.com/in/muthu4all</a>. Nothing here is legal or financial advice.</em></p><section class="src"><h3>Sources</h3><ol><li id="s1">Digital Personal Data Protection Act 2023, section 17(2)(a), and Rules notified on 14 November 2025. A challenge to parts of the Act is before the Supreme Court.</li><li id="s2"><i>K.S. Puttaswamy v. Union of India</i>, Supreme Court of India, 24 August 2017, read in case summaries.</li><li id="s3">Bitkom, 5 May 2026. Companies with 100 or more staff.</li></ol></section></main></div><script>const L=[...document.querySelectorAll(".cols nav a")],H=L.map(a=>document.querySelector(a.hash));addEventListener("scroll",()=>{let k=0;H.forEach((h,i)=>{if(h.getBoundingClientRect().top<140)k=i});L.forEach((a,i)=>a.classList.toggle("on",i===k))},{passive:true})</script></body></html>

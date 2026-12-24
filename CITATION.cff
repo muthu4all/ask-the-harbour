@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Ask the Harbour: a working demonstration of Answerable Twins"
+message: "If you use this work, please cite it as below."
+type: software
+authors:
+  - family-names: Subramanian
+    given-names: Muthukumar
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+abstract: "An open framework for digital twins that answer questions instead of handing over data, with a harbour simulator, a book, a checker and a proposal to governments."

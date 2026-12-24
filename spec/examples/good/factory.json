@@ -1,0 +1,214 @@
+{
+  "answerable": "1.0",
+  "twin": {
+    "id": "casting-shop",
+    "name": "The casting shop",
+    "kind": "factory",
+    "class": "large",
+    "level": 3,
+    "asOf": "2026-11-30T08:00:00Z",
+    "invented": true
+  },
+  "governance": {
+    "approver": "Question office",
+    "independentBody": "Office of the Twin Commissioner",
+    "voluntary": false,
+    "law": "Harbour and Industry Records Act (invented)",
+    "renewBy": "2031-12-31",
+    "paperRoute": {
+      "samePrice": true,
+      "days": 10
+    },
+    "correction": {
+      "days": 14,
+      "ifMissed": "marked-disputed"
+    },
+    "compensation": "Paid for harm from a wrong or unlawful answer, without proving intent.",
+    "questionsPerDay": 6
+  },
+  "things": [
+    {
+      "id": "works",
+      "type": "factory",
+      "controlledBy": "Casting Shop Ltd"
+    },
+    {
+      "id": "furnace",
+      "type": "melting furnace",
+      "partOf": "works"
+    },
+    {
+      "id": "treatment",
+      "type": "waste treatment works",
+      "controlledBy": "Clear Metals Ltd"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-power",
+      "thing": "works",
+      "about": "thing",
+      "property": "power for each tonne",
+      "value": 1071,
+      "unit": "kW.h/t",
+      "doubt": 55,
+      "observedAt": "2026-11-30T07:00:00Z",
+      "receivedAt": "2026-11-30T07:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Sealed meter, checked by the supplier",
+      "grade": "A",
+      "answeredBy": {
+        "party": "The works manager",
+        "role": "operator"
+      }
+    }
+  ],
+  "flows": [
+    {
+      "id": "dross-1130",
+      "from": "works",
+      "to": "treatment",
+      "what": "Dross, licensed waste",
+      "unit": "kg",
+      "start": "2026-11-27T09:10:00Z",
+      "end": "2026-11-27T13:40:00Z",
+      "sent": {
+        "quantity": 5022,
+        "doubt": 26,
+        "grade": "A",
+        "by": "The works weighbridge"
+      },
+      "received": {
+        "quantity": 4990,
+        "doubt": 26,
+        "grade": "A",
+        "by": "The treatment works’ weighbridge"
+      }
+    }
+  ],
+  "balances": [
+    {
+      "id": "metal-nov",
+      "inside": "works",
+      "what": "Aluminium",
+      "unit": "kg",
+      "from": "2026-11-01T08:00:00Z",
+      "to": "2026-11-30T08:00:00Z",
+      "opening": {
+        "quantity": 18497,
+        "doubt": 270,
+        "grade": "C"
+      },
+      "in": {
+        "quantity": 99014,
+        "doubt": 110,
+        "grade": "B"
+      },
+      "out": {
+        "quantity": 96312,
+        "doubt": 448,
+        "grade": "C"
+      },
+      "closing": {
+        "quantity": 20153,
+        "doubt": 335,
+        "grade": "C"
+      },
+      "knownLoss": {
+        "quantity": 300,
+        "doubt": 100,
+        "grade": "D"
+      },
+      "outsideAnchor": "The metal supplier’s delivery record"
+    }
+  ],
+  "questions": [
+    {
+      "id": "S-06",
+      "version": 1,
+      "text": "Does the waste sent match the waste received?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Environment office",
+        "The public"
+      ],
+      "purposes": [
+        "environment",
+        "public"
+      ],
+      "legalBasis": "Waste law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks",
+      "compulsory": true,
+      "law": "Harbour and Industry Records Act (invented), section 9"
+    },
+    {
+      "id": "S-93",
+      "version": 1,
+      "text": "How much metal do you lose in every casting?",
+      "about": "secret",
+      "step": 1,
+      "askers": [],
+      "purposes": [],
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "never": {
+        "why": "The answer would reveal a trade secret.",
+        "instead": "You may ask whether the loss is inside the legal limit."
+      }
+    }
+  ],
+  "safetySheet": {
+    "shutOffs": [
+      "Gas valve, north wall by gate 2",
+      "Main switch, control room"
+    ],
+    "dangerousStock": [
+      "Molten aluminium, up to 12 t",
+      "Chlorine tablets, 80 kg, store C"
+    ],
+    "exits": [
+      "North gate",
+      "South gate",
+      "Yard door"
+    ],
+    "headcount": "Turnstile count, number only",
+    "gatheringPoint": "Car park, east side",
+    "agreedOn": "2026-10-01"
+  },
+  "log": [
+    {
+      "at": "2026-11-30T09:00:00Z",
+      "asker": {
+        "person": "P. Nair",
+        "office": "Environment office"
+      },
+      "purpose": "environment",
+      "legalBasis": "Waste law",
+      "question": {
+        "id": "S-06",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "answered",
+      "answer": {
+        "says": "Yes",
+        "how": "Two sealed weighbridges, owned by different firms",
+        "grade": "A",
+        "asOf": "2026-11-27T13:40:00Z",
+        "sure": "High",
+        "from": [
+          "dross-1130"
+        ]
+      },
+      "n": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": "cbad3e9fd4bcd65b82fd816e238233332dfd62a12017a80a0ea9e1e0f78d0de0"
+    }
+  ]
+}

@@ -1,0 +1,1767 @@
+{
+ "live": {
+  "shipHours": 240.09,
+  "truckP90": 45.15,
+  "truckMedian": 23.84,
+  "rehandles": 8363,
+  "fillMax": 0.7,
+  "nightTrucks": 494,
+  "co2": 251.63,
+  "co2Ship": 98.16,
+  "berthAir": 1493.71,
+  "gridPeak": 5108.95,
+  "cost": {
+   "ships": 363856.8133673982,
+   "hauliers": 117948.28325750103,
+   "terminal": 279740.5201476177,
+   "cargo": 1440,
+   "neighbours": 4446,
+   "total": 767431.6167725169
+  },
+  "hero": [
+   [
+    1,
+    26.32
+   ],
+   [
+    0,
+    26.4
+   ],
+   [
+    3,
+    56.83
+   ],
+   [
+    5,
+    56.95
+   ]
+  ],
+  "box": "XNRU2239578",
+  "ship": "Copper Meridian",
+  "boxes": 9154,
+  "cap": 13476,
+  "ships": [
+   [
+    "Redshank",
+    -5.1,
+    1.2
+   ],
+   [
+    "Calla Strait",
+    -3.5,
+    8.4
+   ],
+   [
+    "Sanderling",
+    8.4,
+    13.7
+   ],
+   [
+    "Copper Meridian",
+    10.9,
+    18.9
+   ],
+   [
+    "Curlew",
+    15.6,
+    19.4
+   ],
+   [
+    "Long Horizon",
+    20.7,
+    20.7
+   ],
+   [
+    "Seven Harbours",
+    28.7,
+    50.2
+   ],
+   [
+    "Amber Passage",
+    41.2,
+    50.7
+   ],
+   [
+    "Greenshank",
+    50.4,
+    51.5
+   ]
+  ]
+ },
+ "watch": {
+  "box": 7687,
+  "by": 120000,
+  "away": 8
+ },
+ "sims": 128,
+ "tried": 21,
+ "plans": [
+  {
+   "name": "Best for the whole port",
+   "set": {
+    "yardPolicy": "smart",
+    "pooled": true,
+    "quayFirst": true,
+    "berthPolicy": "fit",
+    "appointments": 0.4,
+    "lookahead": 6
+   },
+   "steps": [
+    "Stack each box by when it is expected to leave",
+    "Share every tractor between all the cranes",
+    "Yard cranes serve ships before lorries",
+    "Let a small ship go first when a large one cannot berth",
+    "Move two in five lorry visits out of the rush",
+    "Call more tractors ahead"
+   ],
+   "gain": 0.07313019942710564,
+   "away": 10,
+   "lo": 0.0480655887267869,
+   "hi": 0.10465396993977283,
+   "better": 10,
+   "losers": [
+    "terminal",
+    "cargo",
+    "neighbours"
+   ],
+   "parties": {
+    "ships": -61098.64623674516,
+    "hauliers": -17907.412716499624,
+    "terminal": 12298.473784281854,
+    "cargo": 3186,
+    "neighbours": 3064.5
+   },
+   "day": {
+    "shipHours": 176.54,
+    "truckP90": 47.42,
+    "truckMedian": 19.71,
+    "rehandles": 9157,
+    "fillMax": 0.7,
+    "nightTrucks": 842,
+    "co2": 279.58,
+    "co2Ship": 97.9,
+    "berthAir": 1489.72,
+    "gridPeak": 5108.47,
+    "cost": {
+     "ships": 288669.65664270154,
+     "hauliers": 107742.61501946757,
+     "terminal": 310963.1882332159,
+     "cargo": 5400,
+     "neighbours": 7578,
+     "total": 720353.459895385
+    },
+    "hero": [
+     [
+      1,
+      20.85
+     ],
+     [
+      0,
+      20.93
+     ],
+     [
+      3,
+      30.9
+     ],
+     [
+      5,
+      31.01
+     ]
+    ],
+    "box": "XNRU2239578",
+    "ship": "Copper Meridian",
+    "boxes": 8979,
+    "cap": 13476,
+    "ships": [
+     [
+      "Redshank",
+      -5.1,
+      1.2
+     ],
+     [
+      "Calla Strait",
+      -3.5,
+      8.4
+     ],
+     [
+      "Sanderling",
+      8.4,
+      13.1
+     ],
+     [
+      "Copper Meridian",
+      10.9,
+      16.9
+     ],
+     [
+      "Curlew",
+      15.6,
+      15.6
+     ],
+     [
+      "Long Horizon",
+      20.7,
+      25.1
+     ],
+     [
+      "Seven Harbours",
+      28.7,
+      28.7
+     ],
+     [
+      "Amber Passage",
+      41.2,
+      42
+     ],
+     [
+      "Greenshank",
+      50.4,
+      50.4
+     ],
+     [
+      "Common Thread",
+      50.5,
+      56
+     ],
+     [
+      "Little Tern",
+      66.8,
+      66.8
+     ],
+     [
+      "Quiet Latitude",
+      71.6,
+      71.6
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Quiet nights",
+   "set": {
+    "yardPolicy": "smart",
+    "pooled": true,
+    "quayFirst": true,
+    "berthPolicy": "fit",
+    "lookahead": 6
+   },
+   "steps": [
+    "Stack each box by when it is expected to leave",
+    "Share every tractor between all the cranes",
+    "Yard cranes serve ships before lorries",
+    "Let a small ship go first when a large one cannot berth",
+    "Call more tractors ahead"
+   ],
+   "gain": 0.046549428374465976,
+   "away": 10,
+   "lo": 0.022673581121929187,
+   "hi": 0.07756195725955384,
+   "better": 10,
+   "losers": [
+    "hauliers",
+    "cargo"
+   ],
+   "parties": {
+    "ships": -61350.36002611278,
+    "hauliers": 10895.07738380381,
+    "terminal": 8640.07840473072,
+    "cargo": 3258,
+    "neighbours": 71.1
+   },
+   "day": {
+    "shipHours": 177.84,
+    "truckP90": 48.7,
+    "truckMedian": 26.28,
+    "rehandles": 8954,
+    "fillMax": 0.7,
+    "nightTrucks": 498,
+    "co2": 278.14,
+    "co2Ship": 98.32,
+    "berthAir": 1496.11,
+    "gridPeak": 5105.81,
+    "cost": {
+     "ships": 290403.628272571,
+     "hauliers": 127692.20987610707,
+     "terminal": 304339.8480019103,
+     "cargo": 4500,
+     "neighbours": 4482,
+     "total": 731417.6861505883
+    },
+    "hero": [
+     [
+      1,
+      20.91
+     ],
+     [
+      0,
+      20.98
+     ],
+     [
+      3,
+      32.9
+     ],
+     [
+      5,
+      33.02
+     ]
+    ],
+    "box": "XNRU2239578",
+    "ship": "Copper Meridian",
+    "boxes": 8986,
+    "cap": 13476,
+    "ships": [
+     [
+      "Redshank",
+      -5.1,
+      1.2
+     ],
+     [
+      "Calla Strait",
+      -3.5,
+      8.4
+     ],
+     [
+      "Sanderling",
+      8.4,
+      13.1
+     ],
+     [
+      "Copper Meridian",
+      10.9,
+      17.2
+     ],
+     [
+      "Curlew",
+      15.6,
+      15.6
+     ],
+     [
+      "Long Horizon",
+      20.7,
+      25.2
+     ],
+     [
+      "Seven Harbours",
+      28.7,
+      28.7
+     ],
+     [
+      "Amber Passage",
+      41.2,
+      42
+     ],
+     [
+      "Greenshank",
+      50.4,
+      50.7
+     ],
+     [
+      "Common Thread",
+      50.5,
+      56
+     ],
+     [
+      "Little Tern",
+      66.8,
+      66.8
+     ],
+     [
+      "Quiet Latitude",
+      71.6,
+      71.6
+     ]
+    ]
+   }
+  },
+  {
+   "name": "Fewest changes",
+   "set": {
+    "appointments": 0.4
+   },
+   "steps": [
+    "Move two in five lorry visits out of the rush"
+   ],
+   "gain": 0.017574388633587967,
+   "away": 7,
+   "lo": -0.011348283277314408,
+   "hi": 0.04611725131763911,
+   "better": 8,
+   "losers": [
+    "terminal",
+    "cargo",
+    "neighbours"
+   ],
+   "parties": {
+    "ships": -7089.429535718378,
+    "hauliers": -23396.7173914796,
+    "terminal": 12615.144589684176,
+    "cargo": 234,
+    "neighbours": 2986.2
+   },
+   "day": {
+    "shipHours": 231.7,
+    "truckP90": 45.82,
+    "truckMedian": 19.4,
+    "rehandles": 8513,
+    "fillMax": 0.7,
+    "nightTrucks": 826,
+    "co2": 258.04,
+    "co2Ship": 98.87,
+    "berthAir": 1504.47,
+    "gridPeak": 5095.39,
+    "cost": {
+     "ships": 343288.7739065515,
+     "hauliers": 101616.35335704299,
+     "terminal": 285624.3596034811,
+     "cargo": 1260,
+     "neighbours": 7434,
+     "total": 739223.4868670756
+    },
+    "hero": [
+     [
+      1,
+      26.57
+     ],
+     [
+      0,
+      26.62
+     ],
+     [
+      3,
+      54.85
+     ],
+     [
+      5,
+      54.96
+     ]
+    ],
+    "box": "XNRU2239578",
+    "ship": "Copper Meridian",
+    "boxes": 9236,
+    "cap": 13476,
+    "ships": [
+     [
+      "Redshank",
+      -5.1,
+      1.2
+     ],
+     [
+      "Calla Strait",
+      -3.5,
+      8.4
+     ],
+     [
+      "Sanderling",
+      8.4,
+      13.6
+     ],
+     [
+      "Copper Meridian",
+      10.9,
+      18.7
+     ],
+     [
+      "Curlew",
+      15.6,
+      19.2
+     ],
+     [
+      "Long Horizon",
+      20.7,
+      20.7
+     ],
+     [
+      "Seven Harbours",
+      28.7,
+      50.2
+     ],
+     [
+      "Amber Passage",
+      41.2,
+      50.7
+     ],
+     [
+      "Greenshank",
+      50.4,
+      51.5
+     ],
+     [
+      "Common Thread",
+      50.5,
+      52
+     ]
+    ]
+   }
+  }
+ ],
+ "dots": [
+  [
+   0.10465396993977283,
+   0.08619949437562646,
+   0.0701853567494578,
+   0.07677207801780572,
+   0.08905582576541449,
+   0.0480655887267869,
+   0.05579322647845364,
+   0.05059383272451745,
+   0.06625030393426601,
+   0.08373231755895505
+  ],
+  [
+   0.05115962120439277,
+   0.05715860729964417,
+   0.030572413394560627,
+   0.059823453537731,
+   0.07756195725955384,
+   0.022673581121929187,
+   0.032857744602215355,
+   0.03349100830916363,
+   0.040083779607551384,
+   0.060112117407917776
+  ],
+  [
+   0.027911157219453253,
+   0.01176913051913675,
+   0.04528460075633123,
+   0.007927331997413356,
+   0.0251770123501871,
+   -0.0027251756385928694,
+   0.008124990656833808,
+   -0.011348283277314408,
+   0.04611725131763911,
+   0.017505870434792348
+  ]
+ ],
+ "ban": {
+  "shipHours": 240.05,
+  "truckP90": 85.42,
+  "truckMedian": 41.37,
+  "rehandles": 8263,
+  "fillMax": 0.7,
+  "nightTrucks": 32,
+  "co2": 250.21,
+  "co2Ship": 98.08,
+  "berthAir": 1492.54,
+  "gridPeak": 5108.95,
+  "cost": {
+   "ships": 362023.9920800453,
+   "hauliers": 195955.60851519005,
+   "terminal": 276544.016585965,
+   "cargo": 1800,
+   "neighbours": 288,
+   "total": 836611.6171812003
+  },
+  "hero": [
+   [
+    1,
+    26.36
+   ],
+   [
+    0,
+    26.43
+   ],
+   [
+    0,
+    55.02
+   ],
+   [
+    3,
+    57.76
+   ],
+   [
+    5,
+    57.87
+   ]
+  ],
+  "box": "XNRU2239578",
+  "ship": "Copper Meridian",
+  "boxes": 9258,
+  "cap": 13476,
+  "ships": [
+   [
+    "Redshank",
+    -5.1,
+    1.2
+   ],
+   [
+    "Calla Strait",
+    -3.5,
+    8.4
+   ],
+   [
+    "Sanderling",
+    8.4,
+    13.7
+   ],
+   [
+    "Copper Meridian",
+    10.9,
+    18.9
+   ],
+   [
+    "Curlew",
+    15.6,
+    19.4
+   ],
+   [
+    "Long Horizon",
+    20.7,
+    20.7
+   ],
+   [
+    "Seven Harbours",
+    28.7,
+    50.2
+   ],
+   [
+    "Amber Passage",
+    41.2,
+    50.7
+   ],
+   [
+    "Greenshank",
+    50.4,
+    51.5
+   ],
+   [
+    "Common Thread",
+    50.5,
+    69.5
+   ],
+   [
+    "Little Tern",
+    66.8,
+    71
+   ]
+  ]
+ },
+ "shore": {
+  "shipHours": 240.09,
+  "truckP90": 45.15,
+  "truckMedian": 23.84,
+  "rehandles": 8363,
+  "fillMax": 0.7,
+  "nightTrucks": 494,
+  "co2": 217.49,
+  "co2Ship": 0,
+  "berthAir": 0,
+  "gridPeak": 9796.45,
+  "cost": {
+   "ships": 363856.8133673982,
+   "hauliers": 117948.28325750103,
+   "terminal": 279740.5201476177,
+   "cargo": 1440,
+   "neighbours": 4446,
+   "total": 767431.6167725169
+  },
+  "hero": [
+   [
+    1,
+    26.32
+   ],
+   [
+    0,
+    26.4
+   ],
+   [
+    3,
+    56.83
+   ],
+   [
+    5,
+    56.95
+   ]
+  ],
+  "box": "XNRU2239578",
+  "ship": "Copper Meridian",
+  "boxes": 9154,
+  "cap": 13476,
+  "ships": [
+   [
+    "Redshank",
+    -5.1,
+    1.2
+   ],
+   [
+    "Calla Strait",
+    -3.5,
+    8.4
+   ],
+   [
+    "Sanderling",
+    8.4,
+    13.7
+   ],
+   [
+    "Copper Meridian",
+    10.9,
+    18.9
+   ],
+   [
+    "Curlew",
+    15.6,
+    19.4
+   ],
+   [
+    "Long Horizon",
+    20.7,
+    20.7
+   ],
+   [
+    "Seven Harbours",
+    28.7,
+    50.2
+   ],
+   [
+    "Amber Passage",
+    41.2,
+    50.7
+   ],
+   [
+    "Greenshank",
+    50.4,
+    51.5
+   ]
+  ]
+ },
+ "shoreGrid": [
+  [
+   0,
+   181.8682737854924,
+   83.70986335450768
+  ],
+  [
+   0.213,
+   214.8890179427804,
+   147.03168203614314
+  ],
+  [
+   0.45,
+   251.6304093290586,
+   217.48835352697697
+  ],
+  [
+   0.69,
+   288.83688161896066,
+   288.8368816189606
+  ],
+  [
+   0.727,
+   294.57287943032054,
+   299.8364463664748
+  ],
+  [
+   0.9,
+   321.39254487262485,
+   351.26684369944627
+  ]
+ ],
+ "forty": [
+  [
+   "Change nothing",
+   "1101111011011110000111001111111111011111"
+  ],
+  [
+   "Best for the whole port",
+   "1111111111111111111111111111111111111111"
+  ],
+  [
+   "Quiet nights",
+   "1111111111111111111111111111111111111111"
+  ],
+  [
+   "Fewest changes",
+   "1101111011111110001111000101000111110110"
+  ]
+ ],
+ "real": [
+  {
+   "shipHours": 240.59,
+   "truckP90": 52.86,
+   "truckMedian": 27.9,
+   "rehandles": 9389,
+   "fillMax": 0.7,
+   "nightTrucks": 475,
+   "co2": 286.6,
+   "co2Ship": 112.12,
+   "berthAir": 1706.13,
+   "gridPeak": 5084.75,
+   "cost": {
+    "ships": 401844.2722178538,
+    "hauliers": 134983.10929367802,
+    "terminal": 315904.8805632346,
+    "cargo": 1620,
+    "neighbours": 4275,
+    "total": 858627.2620747664
+   },
+   "hero": [
+    [
+     1,
+     23.27
+    ],
+    [
+     0,
+     23.31
+    ],
+    [
+     3,
+     32.86
+    ],
+    [
+     5,
+     32.95
+    ]
+   ],
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     13.4,
+     26.5
+    ],
+    [
+     "Copper Meridian",
+     9.3,
+     19.4,
+     48.5
+    ],
+    [
+     "Curlew",
+     15.1,
+     20,
+     43.5
+    ],
+    [
+     "Long Horizon",
+     22.9,
+     22.9,
+     48.9
+    ],
+    [
+     "Seven Harbours",
+     23.9,
+     44.5,
+     0
+    ],
+    [
+     "Amber Passage",
+     43.1,
+     45,
+     0
+    ],
+    [
+     "Greenshank",
+     44.9,
+     49.4,
+     0
+    ],
+    [
+     "Common Thread",
+     51.3,
+     51.3,
+     0
+    ]
+   ]
+  },
+  {
+   "shipHours": 184.01,
+   "truckP90": 45.24,
+   "truckMedian": 19.91,
+   "rehandles": 9045,
+   "fillMax": 0.7,
+   "nightTrucks": 809,
+   "co2": 279.25,
+   "co2Ship": 99.57,
+   "berthAir": 1515.23,
+   "gridPeak": 5162.62,
+   "cost": {
+    "ships": 330630.4162503255,
+    "hauliers": 107207.78810406176,
+    "terminal": 306733.9172946862,
+    "cargo": 5580,
+    "neighbours": 7281,
+    "total": 757433.1216490734
+   },
+   "hero": [
+    [
+     1,
+     21.02
+    ],
+    [
+     0,
+     21.09
+    ],
+    [
+     3,
+     30.83
+    ],
+    [
+     5,
+     30.92
+    ]
+   ],
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     12.9,
+     24.3
+    ],
+    [
+     "Copper Meridian",
+     9.3,
+     17.4,
+     31.2
+    ],
+    [
+     "Curlew",
+     15.1,
+     15.1,
+     25.2
+    ],
+    [
+     "Long Horizon",
+     22.9,
+     24.7,
+     50
+    ],
+    [
+     "Seven Harbours",
+     23.9,
+     28.7,
+     0
+    ],
+    [
+     "Amber Passage",
+     43.1,
+     43.1,
+     0
+    ],
+    [
+     "Greenshank",
+     44.9,
+     44.9,
+     0
+    ],
+    [
+     "Common Thread",
+     51.3,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "shipHours": 185.13,
+   "truckP90": 60.3,
+   "truckMedian": 29.48,
+   "rehandles": 8890,
+   "fillMax": 0.7,
+   "nightTrucks": 491,
+   "co2": 277.31,
+   "co2Ship": 99.78,
+   "berthAir": 1518.33,
+   "gridPeak": 5191.96,
+   "cost": {
+    "ships": 333502.7272669931,
+    "hauliers": 145928.68787198508,
+    "terminal": 301483.93945424876,
+    "cargo": 6300,
+    "neighbours": 4419,
+    "total": 791634.3545932269
+   },
+   "hero": [
+    [
+     1,
+     21.11
+    ],
+    [
+     0,
+     21.2
+    ],
+    [
+     3,
+     32.89
+    ],
+    [
+     5,
+     32.98
+    ]
+   ],
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     12.9,
+     24.4
+    ],
+    [
+     "Copper Meridian",
+     9.3,
+     17.4,
+     31.2
+    ],
+    [
+     "Curlew",
+     15.1,
+     15.1,
+     25.4
+    ],
+    [
+     "Long Horizon",
+     22.9,
+     24.9,
+     50.4
+    ],
+    [
+     "Seven Harbours",
+     23.9,
+     29,
+     0
+    ],
+    [
+     "Amber Passage",
+     43.1,
+     43.1,
+     0
+    ],
+    [
+     "Greenshank",
+     44.9,
+     44.9,
+     0
+    ],
+    [
+     "Common Thread",
+     51.3,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "shipHours": 251.4,
+   "truckP90": 43.54,
+   "truckMedian": 19.63,
+   "rehandles": 9438,
+   "fillMax": 0.7,
+   "nightTrucks": 790,
+   "co2": 287.82,
+   "co2Ship": 114.84,
+   "berthAir": 1747.51,
+   "gridPeak": 5093.21,
+   "cost": {
+    "ships": 417030.6097602919,
+    "hauliers": 102276.44043374425,
+    "terminal": 316947.93356371176,
+    "cargo": 1440,
+    "neighbours": 7110,
+    "total": 844804.9837577478
+   },
+   "hero": [
+    [
+     1,
+     22.81
+    ],
+    [
+     0,
+     22.9
+    ],
+    [
+     3,
+     30.86
+    ],
+    [
+     5,
+     30.96
+    ]
+   ],
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     13.6,
+     26.9
+    ],
+    [
+     "Copper Meridian",
+     9.3,
+     19.1,
+     50.9
+    ],
+    [
+     "Curlew",
+     15.1,
+     19.6,
+     41.9
+    ],
+    [
+     "Long Horizon",
+     22.9,
+     22.9,
+     49.1
+    ],
+    [
+     "Seven Harbours",
+     23.9,
+     42.4,
+     0
+    ],
+    [
+     "Amber Passage",
+     43.1,
+     49.6,
+     0
+    ],
+    [
+     "Greenshank",
+     44.9,
+     51.4,
+     0
+    ],
+    [
+     "Common Thread",
+     51.3,
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "says": [
+  {
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     13.1,
+     24.5
+    ],
+    [
+     "Copper Meridian",
+     10.9,
+     16.9,
+     31.2
+    ],
+    [
+     "Curlew",
+     15.6,
+     15.6,
+     25.7
+    ],
+    [
+     "Long Horizon",
+     20.7,
+     25.1,
+     49.8
+    ],
+    [
+     "Seven Harbours",
+     28.7,
+     28.7,
+     62.5
+    ],
+    [
+     "Amber Passage",
+     41.2,
+     42,
+     55.5
+    ],
+    [
+     "Greenshank",
+     50.4,
+     50.4,
+     62
+    ],
+    [
+     "Common Thread",
+     50.5,
+     56,
+     0
+    ],
+    [
+     "Little Tern",
+     66.8,
+     66.8,
+     0
+    ],
+    [
+     "Quiet Latitude",
+     71.6,
+     71.6,
+     0
+    ]
+   ]
+  },
+  {
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     13.1,
+     24.8
+    ],
+    [
+     "Copper Meridian",
+     10.9,
+     17.2,
+     31.2
+    ],
+    [
+     "Curlew",
+     15.6,
+     15.6,
+     25.8
+    ],
+    [
+     "Long Horizon",
+     20.7,
+     25.2,
+     50.1
+    ],
+    [
+     "Seven Harbours",
+     28.7,
+     28.7,
+     62.2
+    ],
+    [
+     "Amber Passage",
+     41.2,
+     42,
+     55.5
+    ],
+    [
+     "Greenshank",
+     50.4,
+     50.7,
+     62.7
+    ],
+    [
+     "Common Thread",
+     50.5,
+     56,
+     0
+    ],
+    [
+     "Little Tern",
+     66.8,
+     66.8,
+     0
+    ],
+    [
+     "Quiet Latitude",
+     71.6,
+     71.6,
+     0
+    ]
+   ]
+  },
+  {
+   "ships": [
+    [
+     "Sanderling",
+     8.4,
+     13.6,
+     29.7
+    ],
+    [
+     "Copper Meridian",
+     10.9,
+     18.7,
+     46.8
+    ],
+    [
+     "Curlew",
+     15.6,
+     19.2,
+     46.3
+    ],
+    [
+     "Long Horizon",
+     20.7,
+     20.7,
+     45.4
+    ],
+    [
+     "Seven Harbours",
+     28.7,
+     50.2,
+     0
+    ],
+    [
+     "Amber Passage",
+     41.2,
+     50.7,
+     0
+    ],
+    [
+     "Greenshank",
+     50.4,
+     51.5,
+     0
+    ],
+    [
+     "Common Thread",
+     50.5,
+     52,
+     0
+    ],
+    [
+     "Little Tern",
+     66.8,
+     0,
+     0
+    ],
+    [
+     "Quiet Latitude",
+     71.6,
+     0,
+     0
+    ]
+   ]
+  }
+ ],
+ "future": [
+  {
+   "name": "Change nothing",
+   "cost": 0,
+   "cells": [
+    [
+     "tight",
+     null,
+     73,
+     7.7,
+     52
+    ],
+    [
+     "full",
+     "Ships queue for a berth",
+     82,
+     13,
+     89
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     53.2,
+     818
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     54.7,
+     1029
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     57.4,
+     1198
+    ]
+   ]
+  },
+  {
+   "name": "Run it better",
+   "cost": 14,
+   "cells": [
+    [
+     "tight",
+     null,
+     70,
+     1.6,
+     25
+    ],
+    [
+     "tight",
+     null,
+     79,
+     4.4,
+     28
+    ],
+    [
+     "full",
+     "Ships queue for a berth",
+     84,
+     50.8,
+     516
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     52.5,
+     887
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     55.6,
+     936
+    ]
+   ]
+  },
+  {
+   "name": "More machines",
+   "cost": 95,
+   "cells": [
+    [
+     "tight",
+     null,
+     73,
+     3.8,
+     25
+    ],
+    [
+     "tight",
+     null,
+     82,
+     7.6,
+     28
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     53.2,
+     792
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     54.7,
+     1064
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     85,
+     57.4,
+     1264
+    ]
+   ]
+  },
+  {
+   "name": "Better rules and a larger yard",
+   "cost": 120,
+   "cells": [
+    [
+     "copes",
+     null,
+     57,
+     0.9,
+     23
+    ],
+    [
+     "copes",
+     null,
+     65,
+     2,
+     23
+    ],
+    [
+     "tight",
+     null,
+     73,
+     6.4,
+     24
+    ],
+    [
+     "full",
+     "Ships queue for a berth",
+     79,
+     41.5,
+     308
+    ],
+    [
+     "full",
+     "Lorries queue at the gate",
+     80,
+     55.6,
+     858
+    ]
+   ]
+  },
+  {
+   "name": "A new berth",
+   "cost": 430,
+   "cells": [
+    [
+     "copes",
+     null,
+     45,
+     0.4,
+     24
+    ],
+    [
+     "copes",
+     null,
+     51,
+     0.1,
+     24
+    ],
+    [
+     "copes",
+     null,
+     57,
+     0.2,
+     24
+    ],
+    [
+     "copes",
+     null,
+     63,
+     1,
+     24
+    ],
+    [
+     "tight",
+     null,
+     74,
+     4.3,
+     26
+    ]
+   ]
+  }
+ ],
+ "house": [
+  [
+   5.695,
+   19,
+   true
+  ],
+  [
+   12.695,
+   19,
+   false
+  ],
+  [
+   8.425,
+   0,
+   true
+  ]
+ ],
+ "street": {
+  "evening": [
+   [
+    0,
+    121,
+    true
+   ],
+   [
+    6,
+    159,
+    true
+   ],
+   [
+    10,
+    187,
+    false
+   ],
+   [
+    14,
+    215,
+    false
+   ],
+   [
+    18,
+    243,
+    false
+   ]
+  ],
+  "cheap": [
+   [
+    0,
+    121,
+    true
+   ],
+   [
+    6,
+    121,
+    true
+   ],
+   [
+    10,
+    121,
+    true
+   ],
+   [
+    14,
+    130,
+    true
+   ],
+   [
+    18,
+    158,
+    true
+   ]
+  ],
+  "turns": [
+   [
+    0,
+    121,
+    true
+   ],
+   [
+    6,
+    121,
+    true
+   ],
+   [
+    10,
+    121,
+    true
+   ],
+   [
+    14,
+    121,
+    true
+   ],
+   [
+    18,
+    121,
+    true
+   ]
+  ]
+ },
+ "rain": [
+  [
+   10,
+   {
+    "homes": 40,
+    "fail": 18,
+    "each": 265.94063519949043,
+    "cost": 4786.9314335908275
+   }
+  ],
+  [
+   20,
+   {
+    "homes": 40,
+    "fail": 25,
+    "each": 401.22364676779137,
+    "cost": 10030.591169194784
+   }
+  ],
+  [
+   40,
+   {
+    "homes": 40,
+    "fail": 36,
+    "each": 742.6415119648705,
+    "cost": 26735.094430735335
+   }
+  ]
+ ],
+ "factory": [
+  [
+   "none",
+   745.1340518770849,
+   630.8415014882899,
+   [],
+   {
+    "open": 18497.07176474253,
+    "bought": 99013.72170484431,
+    "product": 84261.32196034674,
+    "turnings": 7029.239373877997,
+    "dross": 5022.218781430671,
+    "close": 20152.87930205435
+   }
+  ],
+  [
+   "dump",
+   745.1340518770849,
+   630.8415014882899,
+   [
+    "handover"
+   ],
+   {
+    "open": 18497.07176474253,
+    "bought": 99013.72170484431,
+    "product": 84261.32196034674,
+    "turnings": 7029.239373877997,
+    "dross": 5022.218781430671,
+    "close": 20152.87930205435
+   }
+  ],
+  [
+   "offbook",
+   6745.134051877085,
+   630.8415014882899,
+   [
+    "balance",
+    "energy"
+   ],
+   {
+    "open": 18497.07176474253,
+    "bought": 99013.72170484431,
+    "product": 78261.32196034674,
+    "turnings": 7029.239373877997,
+    "dross": 5022.218781430671,
+    "close": 20152.87930205435
+   }
+  ],
+  [
+   "both",
+   742.6106907172252,
+   630.8415014882899,
+   [
+    "energy",
+    "supplier"
+   ],
+   {
+    "open": 18497.07176474253,
+    "bought": 92293.72170484431,
+    "product": 78261.32196034674,
+    "turnings": 7029.239373877997,
+    "dross": 5022.218781430671,
+    "close": 19435.40266321421
+   }
+  ],
+  [
+   "collude",
+   745.1340518770849,
+   630.8415014882899,
+   [],
+   {
+    "open": 18497.07176474253,
+    "bought": 99013.72170484431,
+    "product": 84261.32196034674,
+    "turnings": 7029.239373877997,
+    "dross": 5022.218781430671,
+    "close": 20152.87930205435
+   }
+  ]
+ ],
+ "shop": [
+  {
+   "open": 420,
+   "bought": 1300,
+   "sold": 1268,
+   "waste": 14,
+   "counted": 426,
+   "expected": 438,
+   "gap": 12,
+   "sigma": 7.810249675906654,
+   "z": 1.5364425591947517,
+   "flag": false
+  },
+  {
+   "open": 420,
+   "bought": 1300,
+   "sold": 1268,
+   "waste": 14,
+   "counted": 398,
+   "expected": 438,
+   "gap": 40,
+   "sigma": 7.810249675906654,
+   "z": 5.1214751973158394,
+   "flag": true
+  }
+ ]
+}

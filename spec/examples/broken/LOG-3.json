@@ -1,0 +1,419 @@
+{
+  "answerable": "1.0",
+  "twin": {
+    "id": "the-harbour",
+    "name": "The harbour",
+    "kind": "harbour",
+    "class": "large",
+    "level": 4,
+    "asOf": "2026-11-12T08:00:00Z",
+    "invented": true,
+    "goodFor": [
+      "berth plans",
+      "yard plans",
+      "gate bookings",
+      "cold boxes"
+    ],
+    "backtest": {
+      "comparedWith": "One simulated day that the planner had not seen",
+      "days": 1,
+      "typicalError": "Slowest tenth of lorry visits: 49 minutes forecast, 60 minutes happened"
+    }
+  },
+  "governance": {
+    "approver": "Question office",
+    "independentBody": "Office of the Twin Commissioner",
+    "voluntary": false,
+    "law": "Harbour and Industry Records Act (invented)",
+    "renewBy": "2031-12-31",
+    "paperRoute": {
+      "samePrice": true,
+      "days": 10
+    },
+    "correction": {
+      "days": 14,
+      "ifMissed": "marked-disputed"
+    },
+    "compensation": "Paid for harm from a wrong or unlawful answer, without proving intent.",
+    "questionsPerDay": 3
+  },
+  "things": [
+    {
+      "id": "harbour",
+      "type": "container terminal",
+      "controlledBy": "The terminal"
+    },
+    {
+      "id": "berth-2",
+      "type": "berth",
+      "partOf": "harbour"
+    },
+    {
+      "id": "crane-4",
+      "type": "quay crane",
+      "partOf": "berth-2"
+    },
+    {
+      "id": "block-c",
+      "type": "yard block",
+      "partOf": "harbour"
+    },
+    {
+      "id": "box-3",
+      "type": "cold container",
+      "name": "Box MRDU 418207 3",
+      "partOf": "block-c"
+    },
+    {
+      "id": "town-store",
+      "type": "pharmacy stockroom",
+      "controlledBy": "The town pharmacy"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-weight",
+      "thing": "box-3",
+      "about": "thing",
+      "property": "gross weight",
+      "value": 28.7,
+      "unit": "t",
+      "doubt": 0.025,
+      "observedAt": "2026-11-12T02:31:00Z",
+      "receivedAt": "2026-11-12T02:31:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Weighbridge, last checked in March",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The terminal",
+        "role": "operator"
+      }
+    },
+    {
+      "id": "f-offplug",
+      "thing": "box-3",
+      "about": "thing",
+      "property": "longest time without power",
+      "value": 0.3,
+      "unit": "h",
+      "doubt": 0.02,
+      "observedAt": "2026-11-12T07:56:00Z",
+      "receivedAt": "2026-11-12T07:56:00Z",
+      "goodUntil": "2026-11-12T20:00:00Z",
+      "how": "Sealed temperature logger",
+      "grade": "A",
+      "answeredBy": {
+        "party": "The cargo owner",
+        "role": "owner"
+      }
+    },
+    {
+      "id": "f-crane",
+      "thing": "crane-4",
+      "about": "work",
+      "property": "lifts this shift",
+      "value": 141,
+      "unit": "1",
+      "doubt": 0,
+      "observedAt": "2026-11-12T06:00:00Z",
+      "receivedAt": "2026-11-12T06:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Crane log",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The shift",
+        "role": "worker"
+      },
+      "deleteAfter": "2026-12-12T06:00:00Z"
+    },
+    {
+      "id": "f-count",
+      "thing": "harbour",
+      "about": "thing",
+      "property": "boxes in the yard",
+      "value": 4286,
+      "unit": "1",
+      "doubt": 3,
+      "observedAt": "2026-11-12T07:00:00Z",
+      "receivedAt": "2026-11-12T07:00:00Z",
+      "goodUntil": "2026-11-13T08:00:00Z",
+      "how": "Gate, crane and yard counts, kept by three systems",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The terminal",
+        "role": "operator"
+      }
+    }
+  ],
+  "balances": [
+    {
+      "id": "yard-day",
+      "inside": "harbour",
+      "what": "Boxes in the yard",
+      "unit": "boxes",
+      "from": "2026-11-11T08:00:00Z",
+      "to": "2026-11-12T08:00:00Z",
+      "opening": {
+        "quantity": 4310,
+        "doubt": 1,
+        "grade": "B"
+      },
+      "in": {
+        "quantity": 1902,
+        "doubt": 1,
+        "grade": "B"
+      },
+      "out": {
+        "quantity": 1926,
+        "doubt": 1,
+        "grade": "B"
+      },
+      "closing": {
+        "quantity": 4286,
+        "doubt": 1,
+        "grade": "B"
+      },
+      "outsideAnchor": "The ships’ own loading lists"
+    }
+  ],
+  "questions": [
+    {
+      "id": "H-01",
+      "version": 2,
+      "text": "Did this box stay cold?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Port health",
+        "Cargo owner"
+      ],
+      "purposes": [
+        "health",
+        "contract"
+      ],
+      "legalBasis": "Medicines law, or the cargo contract",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "H-02",
+      "version": 1,
+      "text": "Does the yard balance?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Customs",
+        "The public"
+      ],
+      "purposes": [
+        "customs",
+        "public"
+      ],
+      "legalBasis": "Customs law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "H-04",
+      "version": 1,
+      "text": "What dangerous goods are in this block, and what is beside them?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Fire service"
+      ],
+      "purposes": [
+        "safety"
+      ],
+      "legalBasis": "Fire law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "H-08",
+      "version": 1,
+      "text": "Give me the full papers for this box.",
+      "about": "thing",
+      "step": 2,
+      "askers": [
+        "Customs"
+      ],
+      "purposes": [
+        "customs"
+      ],
+      "legalBasis": "Customs law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "H-09",
+      "version": 1,
+      "text": "How many lifts did the night shift make last week?",
+      "about": "work",
+      "step": 1,
+      "askers": [
+        "Port safety office"
+      ],
+      "purposes": [
+        "public"
+      ],
+      "legalBasis": "Port safety law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "nothing",
+      "minGroup": 8,
+      "delayDays": 7
+    },
+    {
+      "id": "H-90",
+      "version": 1,
+      "text": "List every driver who came here last month.",
+      "about": "person",
+      "step": 1,
+      "askers": [],
+      "purposes": [],
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "never": {
+        "why": "The answer would describe a person, not a thing.",
+        "instead": "A judge can order it for one named case."
+      }
+    }
+  ],
+  "workingDoor": [
+    {
+      "id": "g-1",
+      "recipient": "Hillside Haulage",
+      "job": "Collect Box MRDU 418207 3",
+      "fields": [
+        "box number",
+        "block and row",
+        "gross weight",
+        "gate time"
+      ],
+      "from": "2026-11-12T06:00:00Z",
+      "until": "2026-11-12T18:00:00Z",
+      "mayReuse": false
+    }
+  ],
+  "safetySheet": {
+    "shutOffs": [
+      "Main switch, substation 1",
+      "Fuel valve, quay store"
+    ],
+    "dangerousStock": [
+      "Listed by block, live, on the fire service’s screen"
+    ],
+    "exits": [
+      "Gate 1",
+      "Gate 2",
+      "Quay steps"
+    ],
+    "headcount": "Gate count, number only",
+    "gatheringPoint": "Lorry park, west side",
+    "agreedOn": "2026-09-15"
+  },
+  "log": [
+    {
+      "at": "2026-11-12T08:02:00Z",
+      "asker": {
+        "person": "L. Marchetti",
+        "office": "Port health"
+      },
+      "purpose": "health",
+      "legalBasis": "Medicines law",
+      "question": {
+        "id": "H-01",
+        "version": 2,
+        "of": "Box MRDU 418207 3"
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "answered",
+      "answer": {
+        "says": "Yes",
+        "how": "Sealed temperature logger, matched with the plug record",
+        "grade": "A",
+        "asOf": "2026-11-12T07:56:00Z",
+        "sure": "High",
+        "from": [
+          "f-offplug"
+        ]
+      },
+      "n": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": "06c9f5fd15d039a3663ee20255e48cca32df514581c5e74ac78d0a048ba279b9"
+    },
+    {
+      "at": "2026-11-12T08:15:00Z",
+      "asker": {
+        "person": "J. Whitlock",
+        "office": "Customs"
+      },
+      "purpose": "customs",
+      "legalBasis": "Customs law",
+      "question": {
+        "id": "H-08",
+        "version": 1,
+        "of": "Box MRDU 418207 3"
+      },
+      "step": 2,
+      "notice": {
+        "told": "delayed",
+        "place": "Box MRDU 418207 3",
+        "approvedBy": "Harbour magistrate",
+        "until": "2026-11-26T08:00:00Z"
+      },
+      "result": "answered",
+      "authority": {
+        "by": "Customs",
+        "case": "HM-2026-118",
+        "until": "2026-11-19T08:00:00Z"
+      },
+      "answer": {
+        "says": "Sealed extract opened for one case",
+        "how": "Declaration and weighbridge",
+        "grade": "B",
+        "asOf": "2026-11-12T02:31:00Z",
+        "sure": "High",
+        "from": [
+          "f-weight"
+        ]
+      },
+      "n": 2,
+      "prev": "06c9f5fd15d039a3663ee20255e48cca32df514581c5e74ac78d0a048ba279b9",
+      "receipt": "9112a7e8dd25e4f9654112483da17bc92305a7fe912c2bb8492ad711a3dd6e83"
+    },
+    {
+      "at": "2026-11-12T08:40:00Z",
+      "asker": {
+        "person": "A. Visitor",
+        "office": "Ministry of Transport"
+      },
+      "purpose": "planning",
+      "legalBasis": "None given",
+      "question": {
+        "id": "H-90",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "refused",
+      "refusal": {
+        "why": "The answer would describe a person, not a thing.",
+        "instead": "A judge can order it for one named case."
+      },
+      "n": 3,
+      "prev": "9112a7e8dd25e4f9654112483da17bc92305a7fe912c2bb8492ad711a3dd6e83",
+      "receipt": "00d66485989066526bdb3543818953b5c25f8a8c8b5eb4ad5ce270988afaf213"
+    }
+  ]
+}

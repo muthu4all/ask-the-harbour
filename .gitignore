@@ -1,0 +1,10 @@
+node_modules/
+app/dist/
+app/shots/
+__pycache__/
+*.log
+book/book.html
+book/[a-z].jpg
+book/c[0-9].jpg
+pages/framework.html
+pages/proposal.html

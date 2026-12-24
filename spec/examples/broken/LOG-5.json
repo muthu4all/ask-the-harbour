@@ -1,0 +1,200 @@
+{
+  "answerable": "1.0",
+  "twin": {
+    "id": "corner-shop",
+    "name": "The corner shop",
+    "kind": "shop",
+    "class": "small",
+    "level": 3,
+    "asOf": "2026-11-09T08:00:00Z",
+    "invented": true
+  },
+  "governance": {
+    "approver": "Question office",
+    "independentBody": "Office of the Twin Commissioner",
+    "voluntary": true,
+    "paperRoute": {
+      "samePrice": true,
+      "days": 10
+    },
+    "correction": {
+      "days": 14,
+      "ifMissed": "their-version-stands"
+    },
+    "compensation": "Paid for harm from a wrong or unlawful answer, without proving intent.",
+    "questionsPerDay": 6
+  },
+  "things": [
+    {
+      "id": "shop",
+      "type": "shop"
+    },
+    {
+      "id": "cabinet",
+      "type": "cold cabinet",
+      "partOf": "shop"
+    },
+    {
+      "id": "shelf",
+      "type": "shelves",
+      "partOf": "shop"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-cold",
+      "thing": "cabinet",
+      "about": "thing",
+      "property": "warmest this week",
+      "value": 4,
+      "unit": "Cel",
+      "doubt": 0.5,
+      "observedAt": "2026-11-09T07:50:00Z",
+      "receivedAt": "2026-11-09T07:50:00Z",
+      "goodUntil": "2026-11-16T08:00:00Z",
+      "how": "The cabinet’s own thermometer",
+      "grade": "C",
+      "answeredBy": {
+        "party": "The shopkeeper",
+        "role": "operator"
+      },
+      "disputed": true
+    },
+    {
+      "id": "f-licence",
+      "thing": "shop",
+      "about": "thing",
+      "property": "food licence",
+      "value": "valid until 2027-03-31",
+      "observedAt": "2026-11-01T08:00:00Z",
+      "receivedAt": "2026-11-01T08:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Town register",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The shopkeeper",
+        "role": "operator"
+      }
+    }
+  ],
+  "balances": [
+    {
+      "id": "stock-week",
+      "inside": "shop",
+      "what": "Items on the shelves",
+      "unit": "items",
+      "from": "2026-11-02T08:00:00Z",
+      "to": "2026-11-09T08:00:00Z",
+      "opening": {
+        "quantity": 420,
+        "doubt": 5,
+        "grade": "C"
+      },
+      "in": {
+        "quantity": 1300,
+        "doubt": 2,
+        "grade": "B"
+      },
+      "out": {
+        "quantity": 1268,
+        "doubt": 1,
+        "grade": "C"
+      },
+      "closing": {
+        "quantity": 438,
+        "doubt": 5,
+        "grade": "C"
+      },
+      "knownLoss": {
+        "quantity": 14,
+        "doubt": 1,
+        "grade": "D"
+      },
+      "outsideAnchor": "The wholesaler’s delivery notes"
+    }
+  ],
+  "questions": [
+    {
+      "id": "S-03",
+      "version": 1,
+      "text": "Was the cold cabinet cold enough all week?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Port health"
+      ],
+      "purposes": [
+        "health"
+      ],
+      "legalBasis": "Food safety law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "S-04",
+      "version": 1,
+      "text": "Does the stock add up?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "Insurer"
+      ],
+      "purposes": [
+        "contract"
+      ],
+      "legalBasis": "The shop’s own policy",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks"
+    },
+    {
+      "id": "S-91",
+      "version": 1,
+      "text": "What did this shop take each day this month?",
+      "about": "secret",
+      "step": 1,
+      "askers": [],
+      "purposes": [],
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "never": {
+        "why": "The answer would reveal a trade secret.",
+        "instead": "You may ask whether it is inside the legal limit."
+      }
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-11-09T08:10:00Z",
+      "asker": {
+        "person": "L. Marchetti",
+        "office": "Port health"
+      },
+      "purpose": "health",
+      "legalBasis": "Food safety law",
+      "question": {
+        "id": "S-03",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "answered",
+      "answer": {
+        "says": "Yes, between 1 and 4 degrees",
+        "how": "The cabinet’s own thermometer",
+        "grade": "C",
+        "asOf": "2026-11-09T07:50:00Z",
+        "sure": "Medium: last checked five months ago",
+        "from": [
+          "f-cold"
+        ]
+      },
+      "n": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": "77122343c0f73b46b58ad9b23acb5a0a227a5f6a8c0b16c53a5cff03afd8195e"
+    }
+  ]
+}

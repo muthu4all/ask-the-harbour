@@ -1,0 +1,194 @@
+{
+  "answerable": "1.0",
+  "twin": {
+    "id": "lorry-0412",
+    "name": "Lorry 0412",
+    "kind": "vehicle",
+    "class": "small",
+    "level": 3,
+    "asOf": "2026-11-09T08:00:00Z",
+    "invented": true
+  },
+  "governance": {
+    "approver": "Question office",
+    "independentBody": "Office of the Twin Commissioner",
+    "voluntary": true,
+    "paperRoute": {
+      "samePrice": true,
+      "days": 10
+    },
+    "correction": {
+      "days": 14,
+      "ifMissed": "their-version-stands"
+    },
+    "compensation": "Paid for harm from a wrong or unlawful answer, without proving intent.",
+    "questionsPerDay": 6
+  },
+  "things": [
+    {
+      "id": "lorry",
+      "type": "lorry"
+    },
+    {
+      "id": "axle-3",
+      "type": "axle",
+      "partOf": "lorry"
+    },
+    {
+      "id": "tyre-3l",
+      "type": "tyre",
+      "partOf": "axle-3"
+    }
+  ],
+  "facts": [
+    {
+      "id": "f-axle",
+      "thing": "axle-3",
+      "about": "thing",
+      "property": "load on the axle",
+      "value": 9.6,
+      "unit": "t",
+      "doubt": 0.05,
+      "observedAt": "2026-11-09T06:40:00Z",
+      "receivedAt": "2026-11-09T06:40:00Z",
+      "goodUntil": "2026-11-10T08:00:00Z",
+      "how": "Weighbridge",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The haulier",
+        "role": "operator"
+      }
+    },
+    {
+      "id": "f-tyre",
+      "thing": "tyre-3l",
+      "about": "thing",
+      "property": "tread depth",
+      "value": 4.1,
+      "unit": "mm",
+      "doubt": 0.2,
+      "observedAt": "2026-11-03T08:00:00Z",
+      "receivedAt": "2026-11-03T08:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Test station",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The haulier",
+        "role": "operator"
+      }
+    },
+    {
+      "id": "f-permit",
+      "thing": "lorry",
+      "about": "thing",
+      "property": "road permit",
+      "value": "valid until 2026-12-20",
+      "observedAt": "2026-11-03T08:00:00Z",
+      "receivedAt": "2026-11-03T08:00:00Z",
+      "goodUntil": "2036-01-01T00:00:00Z",
+      "how": "Permit office",
+      "grade": "B",
+      "answeredBy": {
+        "party": "The haulier",
+        "role": "operator"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "R-axle",
+      "version": 4,
+      "words": "No axle may carry more than ten tonnes on this road.",
+      "authority": "City council",
+      "effectiveFrom": "2024-01-01",
+      "check": {
+        "property": "load on the axle",
+        "is": "at-most",
+        "limit": 10,
+        "unit": "t"
+      },
+      "tests": [
+        {
+          "value": 10,
+          "passes": true
+        },
+        {
+          "value": 10.1,
+          "passes": false
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "S-05",
+      "version": 1,
+      "text": "Is this vehicle fit and allowed on the road today?",
+      "about": "thing",
+      "step": 1,
+      "askers": [
+        "City council",
+        "Customs"
+      ],
+      "purposes": [
+        "planning",
+        "customs"
+      ],
+      "legalBasis": "Road traffic law",
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "afterwards": "a-person-looks",
+      "rule": "R-axle"
+    },
+    {
+      "id": "S-92",
+      "version": 1,
+      "text": "Where was this vehicle on Sunday?",
+      "about": "person",
+      "step": 1,
+      "askers": [],
+      "purposes": [],
+      "approvedBy": "Question office",
+      "endsOn": "2027-12-31",
+      "never": {
+        "why": "The answer would describe a person, not a thing.",
+        "instead": "A judge can order it for one named case."
+      }
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-11-09T08:20:00Z",
+      "asker": {
+        "person": "D. Aho",
+        "office": "City council"
+      },
+      "purpose": "planning",
+      "legalBasis": "Road traffic law",
+      "question": {
+        "id": "S-05",
+        "version": 1
+      },
+      "step": 1,
+      "notice": {
+        "told": "at-once"
+      },
+      "result": "answered",
+      "answer": {
+        "says": "Yes",
+        "how": "Weighbridge and test station",
+        "grade": "B",
+        "asOf": "2026-11-03T08:00:00Z",
+        "sure": "High",
+        "from": [
+          "f-axle",
+          "f-tyre",
+          "f-permit"
+        ]
+      },
+      "n": 1,
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "receipt": "96704edf3c8c804b80ec889b0b522cf2936d1627542b618fc69ea315857817fb"
+    }
+  ]
+}
